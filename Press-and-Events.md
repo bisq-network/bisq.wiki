@@ -32,6 +32,7 @@ July 14th, 2014: [Mike Hearn Google+ posting](https://plus.google.com/+MikeHearn
 
 Essays
 -----
+
 Aug 29th, 2014: [Chris Beams: Eliminating Bitcoin's Weakest Link](http://chris.beams.io/posts/bitsquare/) 
 
 Aug 10th, 2014: [Chris Beams: The Revolution Will Not Be Centralized](http://chris.beams.io/posts/revolution/) 
