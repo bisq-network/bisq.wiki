@@ -2,7 +2,7 @@ Events
 ------
 ### Upcoming Events:  
  
-October 04, 2014: [Version 0.1 presentation together with Lloyd @BTC BBQ](http://www.meetup.com/bitcoin-barcelona/events/211156922/)  
+October 04, 2014: [Version 0.1 presentation together with Lloyd @BCN Meetup](http://www.meetup.com/bitcoin-barcelona/events/211156922/)  
 
 ### Past events:  
 October 02, 2014: [Version 0.1 presentation together with Lloyd @BCN Meetup](http://www.meetup.com/bitcoin-barcelona/events/208734292/) 
