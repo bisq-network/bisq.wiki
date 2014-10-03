@@ -2,20 +2,20 @@ Events
 ------
 ### Upcoming Events:  
  
-October 04, 2014: [Version 0.1 presentation together with Lloyd @BCN Meetup](http://www.meetup.com/bitcoin-barcelona/events/211156922/)  
+October 04, 2014: [Version 0.1 presentation together with Lloyd @ BCN Meetup](http://www.meetup.com/bitcoin-barcelona/events/211156922/)  
 
 ### Past events:  
-October 02, 2014: [Version 0.1 presentation together with Lloyd @BCN Meetup](http://www.meetup.com/bitcoin-barcelona/events/208734292/) 
+October 02, 2014: [Version 0.1 presentation together with Lloyd @ BCN Meetup](http://www.meetup.com/bitcoin-barcelona/events/208734292/) 
 
 September 10, 2014: [Chris Beams @ SpringOne conference](https://2014.event.springone2gx.com/schedule/sessions/the_revolution_will_not_be_centralized.html) 
 
-September 09, 2014: [Ad hoc presentation @BCN Meetup](http://www.meetup.com/bitcoin-barcelona/events/203215982/) 
+September 09, 2014: [Ad hoc presentation @ BCN Meetup](http://www.meetup.com/bitcoin-barcelona/events/203215982/) 
 
-June 03, 2014: [Proof of concept prototype @Vienna Metalab](http://wiki.bitcoin-austria.at/wiki/Treffen/35) 
+June 03, 2014: [Proof of concept prototype @ Vienna Metalab](http://wiki.bitcoin-austria.at/wiki/Treffen/35) 
 
-May 16, 2014: [Proof of concept prototype @BCN Meetup](http://www.meetup.com/bitcoin-barcelona/events/177734352/) 
+May 16, 2014: [Proof of concept prototype @ BCN Meetup](http://www.meetup.com/bitcoin-barcelona/events/177734352/) 
 
-February 02, 2014: [Initial Bitsquare concept @BCN Meetup](http://www.meetup.com/bitcoin-barcelona/events/165511282/) 
+February 02, 2014: [Initial Bitsquare concept @ BCN Meetup](http://www.meetup.com/bitcoin-barcelona/events/165511282/) 
 
 
 Press
