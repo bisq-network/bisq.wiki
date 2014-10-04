@@ -38,3 +38,9 @@ Aug 29, 2014: [Chris Beams: Eliminating Bitcoin's Weakest Link](http://chris.bea
 Aug 10, 2014: [Chris Beams: The Revolution Will Not Be Centralized](http://chris.beams.io/posts/revolution/) 
 
 February 20, 2014: [Richard Myers: The Future of Bitcoin Exchanges](http://letstalkbitcoin.com/the-future-of-bitcoin-exchanges/) 
+
+
+Miscellaneous
+-----
+
+[Call for theses: Feasibility of Decentralized Bitcoin Exchanges](http://www.csg.uzh.ch/theses.html?thesisid=188/) 
