@@ -43,4 +43,4 @@ February 20, 2014: [Richard Myers: The Future of Bitcoin Exchanges](http://letst
 Miscellaneous
 -----
 
-[Call for theses: Feasibility of Decentralized Bitcoin Exchanges](http://www.csg.uzh.ch/theses.html?thesisid=188/) 
+[Call for theses: Feasibility of Decentralized Bitcoin Exchanges](http://www.csg.uzh.ch/theses.html?thesisid=188) 
