@@ -2,9 +2,11 @@ Events
 ------
 ### Upcoming Events:  
  
-October 04, 2014: [Version 0.1 presentation together with Lloyd @ BCN Meetup](http://www.meetup.com/bitcoin-barcelona/events/211156922/)  
+None scheduled...
 
-### Past events:  
+### Past events: 
+October 04, 2014: [Version 0.1 presentation together with Lloyd @ BCN Meetup](http://www.meetup.com/bitcoin-barcelona/events/211156922/)  
+ 
 October 02, 2014: [Version 0.1 presentation together with Lloyd @ BCN Meetup](http://www.meetup.com/bitcoin-barcelona/events/208734292/) 
 
 September 10, 2014: [Chris Beams @ SpringOne conference](https://2014.event.springone2gx.com/schedule/sessions/the_revolution_will_not_be_centralized.html) 
