@@ -7,3 +7,4 @@ Language   | Volunteer | Email or GitHub ID    | Issue
 Australian | Lloyd     | btcll                 | (none)
 French     | Jonas     | nayow@hotmail.fr      | [#151](https://github.com/bitsquare/bitsquare/issues/151)
 Spanish    | Aleix     | aleix.ripol@gmail.com | [#146](https://github.com/bitsquare/bitsquare/issues/146)
+Swedish    | Richard   | remyers               | [#150](https://github.com/bitsquare/bitsquare/issues/150)
