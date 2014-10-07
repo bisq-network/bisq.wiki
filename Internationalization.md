@@ -4,7 +4,9 @@ See tracking issue at https://github.com/bitsquare/bitsquare/issues/145
 
 Language   | Volunteer | Email or GitHub ID    | Issue
 ---------- | --------- | --------------------- | -----
-Australian | Lloyd     | btcll                 | (none)
+Australian | Lloyd     | btcll                 | [#167](https://github.com/bitsquare/bitsquare/issues/167)
 French     | Jonas     | nayow@hotmail.fr      | [#151](https://github.com/bitsquare/bitsquare/issues/151)
 Spanish    | Aleix     | aleix.ripol@gmail.com | [#146](https://github.com/bitsquare/bitsquare/issues/146)
 Swedish    | Richard   | remyers               | [#150](https://github.com/bitsquare/bitsquare/issues/150)
+Italian    | Steve     | stevemyers            | [#166](https://github.com/bitsquare/bitsquare/issues/166)
+German     | Manfred   | ManfredKarrer         | [#147](https://github.com/bitsquare/bitsquare/issues/147)
