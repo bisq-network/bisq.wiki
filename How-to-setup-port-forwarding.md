@@ -3,7 +3,7 @@ If the automatic port forwarding fails and you have access to your router you ca
 
 Please follow these steps:
 
-1. Open your router (typically at http://192.168.1.1/ or http://192.168.0.1) and go to NAT/Virtual servers(port forwarding,...)
+1. Open your router (typically at http://192.168.1.1 or http://192.168.0.1) and go to NAT/Virtual servers(port forwarding,...)
 2. Add port 7366 to all port fields (internal, external, TCP, UDP)
 3. Set protocol to both TCP/UDP
 4. Use your IP inside your LAN for the Server IP address (192.168.1.*)
