@@ -11,5 +11,7 @@ Please follow these steps:
 6. Add those program arguments when you startup the Bitsquare application:
 --node.port=7366 --node.useManualPortForwarding=true
 
-Here is a screenshot how it look at my router:
+
+Here is a screenshot how it look at my router:  
+
 ![](http://www.screenshot.at/images/portforwarding_example.png)
