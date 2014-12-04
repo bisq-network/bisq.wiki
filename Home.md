@@ -1,1 +1,1 @@
-Welcome to the bitsquare wiki!
+Welcome to the Bitsquare wiki!
