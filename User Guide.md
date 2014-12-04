@@ -23,5 +23,19 @@ http://testnet.bitcoin.peercoinfaucet.com/
 
 http://faucet.elbandi.net/ 
 
+## Getting Started
+### Download and install Bitsquare
+
+Download the latest Bitsquare installer for your operating system (Windows, OSX, Linux) from our releases page. Install as usual.
+
+### P2P Network Connection
+
+To use Bitsquare client you need UPnP to be enabled or Manual Port Forwarding to be set up, to connect to the network.
+
+When your client doesn’t connect on startup, check your router settings to see if UPnP is enabled. Enable if necessary. Try again.
+With UPnP enabled you can simply launch Bitsquare from your operating system’s application menu. 
+Alternatively you can set up Manual Port Forwarding.
+
+A short tutorial about setting up Manual Port Forwarding can be found over here. ADD LINK
 
 
