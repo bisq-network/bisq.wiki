@@ -31,7 +31,7 @@ Save and you’re all set. Doubleclick the .bat files to load two Bitsquare inst
 
 ## Feedback
 
-Should you find any errors in the guide, the application or have suggestions for improvement, please raise an issue[issue](https://github.com/bitsquare/bitsquare/issues/new?labels=%5Bdocs%5D) or send us an email[email](mailto:team@bitsquare.io?subject=User+Guide+feedback).
+Should you find any errors in the guide, the application or have suggestions for improvement, please raise an [issue](https://github.com/bitsquare/bitsquare/issues/new?labels=%5Bdocs%5D) or send us an email[email](mailto:team@bitsquare.io?subject=User+Guide+feedback).
 
 
 
