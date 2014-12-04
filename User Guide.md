@@ -37,7 +37,7 @@ When your client doesn’t connect on startup, check your router settings to see
 With UPnP enabled you can simply launch Bitsquare from your operating system’s application menu. 
 Alternatively you can set up Manual Port Forwarding.
 
-A short tutorial about setting up Manual Port Forwarding can be found over here. ADD LINK
+A short tutorial about setting up Manual Port Forwarding can be found over [here](https://github.com/bitsquare/bitsquare/wiki/How-to-setup-port-forwarding).
 
 ## User Interface
 
