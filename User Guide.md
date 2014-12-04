@@ -1,7 +1,8 @@
 # Bitsquare User Guide
 ## Welcome to our decentralized exchange model.
 Bitsquare is in alpha-stage at the moment. You will be able to test some basic functions in Bitcoin testnet and regtest environments.
-Having trouble along the way? Don’t hesitate to contact the team if you get stuck. Please join us @ #bitsquare-trading in IRC. You will get a warm welcome over there.
+Having trouble along the way? Don’t hesitate to [contact us](https://github.com/bitsquare/bitsquare#staying-in-touch) if you get stuck. Please join us @ #bitsquare-trading in IRC. You will get a warm welcome over there.
+
 Thanks for your interest, we look forward to hearing from you!
 
 # Requirements
@@ -26,7 +27,7 @@ http://faucet.elbandi.net/
 ## Getting Started
 ### Download and install Bitsquare
 
-Download the latest Bitsquare installer for your operating system (Windows, OSX, Linux) from our releases page. Install as usual.
+Download the latest Bitsquare installer for your operating system (Windows, OSX, Linux) from our [releases page](https://bitsquare.io/releases/). Install as usual.
 
 ### P2P Network Connection
 
@@ -38,4 +39,19 @@ Alternatively you can set up Manual Port Forwarding.
 
 A short tutorial about setting up Manual Port Forwarding can be found over here. ADD LINK
 
+## User Interface
 
+Once the splash screen is gone, you are connected to the P2P network and you see the applications UI.
+It should be self-explanatory and when come across unclear situations, please [contact us](https://github.com/bitsquare/bitsquare#staying-in-touch). 
+You should be able to create offers, take other users offers and execute trades.
+[Here](https://vimeo.com/113557042)’s a video where you can have a look at basic use cases. The clip is shot in regtest environment. There’s a tutorial of how to set that up here. ADD LINK
+
+## Issues
+
+In the following you can learn about known problems and restrictions. We want to provide some background to the concepts we use and restrictions that are either caused by the state of development or by the nature of the current testing situation:
+-	**Known restrictions from testing situations:** Testnet limitations: Testnet has a high rate of orphaned blocks and confirmation times can be painfully long. Take that into account when testing.
+
+-	**Known restrictions from development state:**
+Both trading parties need to stay connected to the network until a trade is completed. Otherwise the trade is broken and cannot be finished. 
+-	**Known usability issues:**
+Relay mode is planned for upcoming releases to avoid connectivity issues.
