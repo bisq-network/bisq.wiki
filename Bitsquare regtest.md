@@ -27,7 +27,7 @@ start bitsquare.exe --app.name=Bitsquare-Alice --bootstrap.node.ip=127.0.0.1 --b
 
 start bitsquare.exe --app.name=Bitsquare-Bob --bootstrap.node.ip=127.0.0.1 --bootstrap.node.port=7366 --bootstrap.node.name=localhost --node.port=7368 --bitcoin.network=regtest
 
-You’re all set. Doubleclick the .bat files to load two Bitsquare instances and trade with each other. All limitations from the testnet guide apply in regtest as well.
+Save and you’re all set. Doubleclick the .bat files to load two Bitsquare instances and trade with each other. All limitations from the testnet guide apply in regtest as well.
 
 ## Feedback
 
