@@ -14,7 +14,7 @@ At the moment Bitsquare client supports Bitcoin testnet and regtest only. So you
 
 Alternatively you can use any bitcoin wallet supporting testnet mode e.g. The Android wallet "[Bitcoin Wallet for Testnet](https://play.google.com/store/apps/details?id=de.schildbach.wallet_test&hl=de)". This wallet is tested and working with Bitsquare.
 
-You can find a user guide for regtest over here[here](https://github.com/bitsquare/bitsquare/wiki/Bitsquare-regtest). (Developers only)
+You can find a user guide for regtest over [here](https://github.com/bitsquare/bitsquare/wiki/Bitsquare-regtest). (Developers only)
 
 Note that it might take some time to synchronize your Bitcoin Core wallet with testnet the first time. In testnet mode you’re connected to the network so you need two actors to be able complete trades.
 
