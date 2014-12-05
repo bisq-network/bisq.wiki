@@ -1,17 +1,20 @@
-# Bitsquare User Guide - regtest (regression test mode)
+# How to use Bitsquare with regtest
 
-## About this guide
+## Purpose Of This Guide
 
-This guide is directed towards advanced users that want to execute trades in a local network without a second party.
+This guide is directed towards advanced users that want to execute trades in a local network without a second party. This guide is intended for developers only. It explains how to use Bitsquare running from the regtest network. The regtest differs from the mainnet and testnet networks as it is entirely local to your computer. It is used for quickly testing an application before launching it on the testnet or mainnet. (Read more about the regtest network)[https://bitcoin.org/en/developer-examples#regtest-mode].
 
-##Download and install Bitsquare
+## Download and Install Bitsquare
 
-* Download the latest Bitsquare installer for your operating system (Windows, OSX, Linux) from our releases page. Install as usual.
-* Start Bitcoin Core in regtest mode (edit the bitcoin.conf file to ‘regtest=1’)
+* Download the latest Bitsquare installer for your operating system from our [releases page](https://github.com/bitsquare/bitsquare/releases).
+* Install as usual.
+* Start Bitcoin Core in regtest mode. This is done by editing the bitcoin.conf file (with Bitcoin Core closed) to include: regtest=1
 
 ## Creating 2 Bitsquare instances
 
-* You need the most recent version of Java which you can find [here](https://www.java.com/de/download/). Install it.
+This guide is written for Windows but can be modified to work with Mac and Linux operating systems too.
+
+* You need the most recent version of Java which you can find [here](https://www.java.com/en/download/). Install it.
 
 * Then you need to run this java app: bitsquare-0.1.0-SNAPSHOT-bootstrapNode.jar ADD LINK
 
