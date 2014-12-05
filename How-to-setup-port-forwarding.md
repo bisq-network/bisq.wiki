@@ -4,6 +4,8 @@ At the moment the Bitsquare application only supports two modes:
 
 We plan to add Relay Mode in the future. If automatic port forwarding fails and you have access to your router settings you can easily setup port forwarding manually. 
 
+## Enable Port Forwarding Manually
+
 To enable port forwarding manually please follow these steps:
 
 1. Open your router (typically at http://192.168.1.1 or http://192.168.0.1) and go to NAT/Virtual servers(port forwarding,...)
@@ -17,6 +19,7 @@ To enable port forwarding manually please follow these steps:
 
 (Please note: Every router is different. Please consult the manual for your router if these instructions don't match your router interface)
 
+## Port Forwarding Router Interface Examples
 
 Here are two examples of what the settings could look like in your router menu:  
 
