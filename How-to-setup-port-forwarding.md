@@ -23,6 +23,10 @@ To enable port forwarding manually please follow these steps:
 
 Here are two examples of what the settings could look like in your router menu:  
 
+### Example #1
+
 ![](http://www.screenshot.at/images/portforwarding_example.png)
+
+### Example #2
 
 ![](http://i.imgur.com/Dqm6qQu.png)
