@@ -16,7 +16,7 @@ This guide is written for Windows but can be modified to work with Mac and Linux
 
 * You need the most recent version of Java which you can find [here](https://www.java.com/en/download/). Install it.
 
-* Then you need to run this java app: bitsquare-0.1.0-SNAPSHOT-bootstrapNode.jar ADD LINK
+* Then you need to run this java app:  [bitsquare-0.1.0-SNAPSHOT-bootstrapNode.jar](https://github.com/bitsquare/bitsquare/releases/tag/v0.1.0-SNAPSHOT.1)
 
 * Open the command line interface. Navigate to your Bitsquare installation folder. 
 
