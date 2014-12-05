@@ -1,7 +1,10 @@
-At the moment the Bitsquare application only supports automatic port forwarding (via UPnP or NAT PMP) or manual port forwarding. We will be adding Relay mode in the future.
-If automatic port forwarding fails and you have access to your router settings you can easily setup port forwarding manually. 
+At the moment the Bitsquare application only supports two modes:
+* automatic port forwarding (via UPnP or NAT PMP); or 
+* manual port forwarding. 
 
-Please follow these steps:
+We plan to add Relay Mode in the future. If automatic port forwarding fails and you have access to your router settings you can easily setup port forwarding manually. 
+
+To enable port forwarding manually please follow these steps:
 
 1. Open your router (typically at http://192.168.1.1 or http://192.168.0.1) and go to NAT/Virtual servers(port forwarding,...)
 2. Add port 7366 to all port fields (internal, external, TCP, UDP)
@@ -11,6 +14,8 @@ Please follow these steps:
 6. Add the following program arguments when you startup the Bitsquare application:
 
 --node.port=7366 --node.useManualPortForwarding=true
+
+(Please note: Every router is different. Please consult the manual for your router if these instructions don't match your router interface)
 
 
 Here are two examples of what the settings could look like in your router menu:  
