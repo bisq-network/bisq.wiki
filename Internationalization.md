@@ -10,3 +10,7 @@ Spanish    | Aleix     | aleix.ripol@gmail.com  | [#146](https://github.com/bits
 Swedish    | Richard   | remyers                | [#150](https://github.com/bitsquare/bitsquare/issues/150)
 Italian    | Steve     | stevemyers             | [#166](https://github.com/bitsquare/bitsquare/issues/166)
 German     | Marc      |dropthekidz@hotmail.com | [#147](https://github.com/bitsquare/bitsquare/issues/147)
+
+## Volunteer Yourself
+
+If you speak a language fluently and would like to help translate Bitsquare please add your name to this Wiki page or send us an [email](mailto:team@bitsquare.io?subject=Translation+Help) with details of the language that you can help with.
