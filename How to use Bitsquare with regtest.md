@@ -2,7 +2,7 @@
 
 ## Purpose Of This Guide
 
-This guide is directed towards advanced users that want to execute trades in a local network without a second party. This guide is intended for developers only. It explains how to use Bitsquare running from the regtest network. The regtest differs from the mainnet and testnet networks as it is entirely local to your computer. It is used for quickly testing an application before launching it on the testnet or mainnet. (Read more about the regtest network)[https://bitcoin.org/en/developer-examples#regtest-mode].
+This guide is directed towards advanced users that want to execute trades in a local network without a second party. This guide is intended for developers only. It explains how to use Bitsquare running from the regtest network. The regtest differs from the mainnet and testnet networks as it is entirely local to your computer. It is used for quickly testing an application before launching it on the testnet or mainnet. [Read more about the regtest network](https://bitcoin.org/en/developer-examples#regtest-mode).
 
 ## Download and Install Bitsquare
 
