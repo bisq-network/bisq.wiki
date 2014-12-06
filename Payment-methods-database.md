@@ -1,3 +1,3 @@
-We need information about several aspects (mandatory fields, duration, chargeback risk,...) of different payment methods in all reagions in where Bitsquare will be used. As there is huge variety and locally specific differencies we rely on the help of our community to create a database of the relevant information we need to know for including a particular payment method to the application.
+We need information about several aspects (mandatory data fields, duration for transaction, chargeback risk, costs, ...) of different payment methods in all reagions in where Bitsquare will be used. As there is a huge variety geographically differencies we rely on the help of our community to create a database of the relevant information we need to know for including a particular payment method to the application.
 
 If you are willing to help us please get in touch with us for more information: team@bitsquare.io 
