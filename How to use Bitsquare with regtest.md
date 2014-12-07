@@ -22,9 +22,9 @@ Read [here](https://bitcoinj.github.io/testing) for more information.
 
 * Download the bootstrapNode jar file: [bitsquare-0.1.0-SNAPSHOT-bootstrapNode.jar](https://github.com/bitsquare/bitsquare/releases/download/v0.1.0-SNAPSHOT.1/bitsquare-0.1.0-SNAPSHOT-bootstrapNode.jar). 
 
-* To run the bootstrapNode with: 
+* Run the bootstrapNode with: 
 `java -jar bitsquare-0.1.0-SNAPSHOT-bootstrapNode.jar --node.name localhost`  
-The bootstrap node is needed for the bootstrap process in the local P2P network.
+The bootstrap node is needed for the bootstrap process in the local P2P network. It must be running befor you start the Bitsquare application (as well as Bitcoin Core).
 
 * You need to pass a list of program arguments to the 2 different instances.  
 Instance for Alice as bitcoin buyer:   
