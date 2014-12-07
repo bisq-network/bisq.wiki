@@ -15,7 +15,6 @@ For the first time you need to create 101 blocks with "setgenerate true 101".
 Read [here](https://bitcoinj.github.io/testing) for more information.
 
 ## Running 2 Bitsquare instances
-This guide is written from a Windows users perspective but can be modified to work with Mac and Linux operating systems too.
 
 * You need the have [Java](https://www.java.com/en/download/) (8u20 or better) installed.
 
@@ -25,11 +24,20 @@ This guide is written from a Windows users perspective but can be modified to wo
 java -jar bitsquare-0.1.0-SNAPSHOT-bootstrapNode.jar --node.name localhost  
 The bootstrap node is needed for the bootstrap process in the local P2P network.
 
-* Use a plain text editor (like notepad) and create a bat file (alice.bat) in your Bitsquare installation folder. This contains the following:
+* You need to pass a list of program arguments to the 2 different instances.
+Instance for Alice as bitcoin buyer:  
+--app.name=Bitsquare-Alice --bootstrap.node.ip=127.0.0.1 --bootstrap.node.port=7366 --bootstrap.node.name=localhost --node.port=7367 --bitcoin.network=regtest
+
+Instance for Bob as bitcoin seller: 
+--app.name=Bitsquare-Bob --bootstrap.node.ip=127.0.0.1 --bootstrap.node.port=7366 --bootstrap.node.name=localhost --node.port=7368 --bitcoin.network=regtest
+
+You can use a shell script or bat file to make the startup more convenient.
+Here is an example for windows:
+** Create a plain text editor (like notepad) and create a bat file (e.g. alice.bat) in your Bitsquare installation folder. This contains the following:
 
 start bitsquare.exe --app.name=Bitsquare-Alice --bootstrap.node.ip=127.0.0.1 --bootstrap.node.port=7366 --bootstrap.node.name=localhost --node.port=7367 --bitcoin.network=regtest
 
-* Now do the same for the second application instance (Bob):
+** Now do the same for the second application instance (Bob):
 
 start bitsquare.exe --app.name=Bitsquare-Bob --bootstrap.node.ip=127.0.0.1 --bootstrap.node.port=7366 --bootstrap.node.name=localhost --node.port=7368 --bitcoin.network=regtest
 
