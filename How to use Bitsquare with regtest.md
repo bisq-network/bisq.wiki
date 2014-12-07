@@ -15,7 +15,7 @@ For the first time you need to create 101 blocks with "setgenerate true 101".
 Read [here](https://bitcoinj.github.io/testing) for more information.
 
 ## Running 2 Bitsquare instances
-This guide is written for Windows but can be modified to work with Mac and Linux operating systems too.
+This guide is written from a Windows users perspective but can be modified to work with Mac and Linux operating systems too.
 
 * You need the have [Java](https://www.java.com/en/download/) (8u20 or better) installed.
 
