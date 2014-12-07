@@ -1,21 +1,21 @@
 ## Bitsquare User Guide
 ### Introduction
-To give the community feedback about our development progress and to receive important feedback we release early alpha versions on a regular basis.   
+To give the community feedback about our development progress and to receive important feedback we release early alpha versions on a regular basis.  
+ 
 In the current alpha version you can already exchange bitcoin against a national currency using the bitcoin testnet or regtest mode. The national currency transaction will be simulated in the way that the traders confirm the activities included in a typical national currency transfer (start bank transfer, confirm that money was received on the seller bank account).  
 
 In [regtest mode](https://bitcoin.org/en/developer-examples#regtest-mode) you can run 2 local instances of Bitsquare to simulate a trade between them. In that mode you are not connected with other traders. Please visit our [user guide for regtest mode](https://github.com/bitsquare/bitsquare/wiki/How-to-use-Bitsquare-with-regtest) for more information about that test setup.
 
-In [testnet mode](https://bitcoin.org/en/developer-examples#testnet) you can trade with other peers who are online.  
-Please use very small bitcoin amounts (0.001 BTC) for the offers to not use up the test coins too fast.  
+In [testnet mode](https://bitcoin.org/en/developer-examples#testnet) you can trade with other peers who are online.  Please use very small bitcoin amounts (0.001 BTC) for the offers to not use up the test coins too fast.  
 
-If you want to find enough trading partners online for testing or need help join us at our testing sessions. Sign up for our [mailinglist](https://groups.google.com/forum/#!forum/bitsquare) to receive announcements about our regulary scheduled **Bitsquare WAN parties**.
+If you want to find enough trading partners online for testing or need help join us at our testing sessions. Sign up for our [mailinglist](https://groups.google.com/forum/#!forum/bitsquare) to receive announcements about our regularly scheduled **Bitsquare WAN parties**.
 
 ## Requirements
 ### Download Bitsquare
 Download [the latest version](https://github.com/bitsquare/bitsquare/releases) of Bitsquare. We support all major operating systems.
 
 ### Bitcoin wallet
-If you run Bitcoin Core in [testnet mode](https://bitcoin.org/en/developer-examples#testnet) please consider that the blockchain download might need a few hours.
+If you run Bitcoin Core in [testnet mode](https://bitcoin.org/en/developer-examples#testnet) please consider that the blockchain download might need a few hours. It is best to sync it up early than to miss a test session because you are out of sync with the testnet.
 
 If you want to avoid the blockchain download you can use any other bitcoin wallet supporting testnet like that Android wallet: "[Bitcoin Wallet for Testnet](https://play.google.com/store/apps/details?id=de.schildbach.wallet_test&hl=de)". 
 
@@ -35,9 +35,9 @@ If you get at the startup an error displayed mentioning that you cannot connect 
 
 ## Use cases
 You are able to browse offers, create offers, take other users offers and execute trades.
-You need to fund your offers or trades and you can withdraw after a sucessful trade. 
+You need to fund your offers or trades and you can withdraw after a successful trade. 
 As long as an offer is not taken by another trader you can remove the offer any time. Transaction history and trade history give a basic overview about the past activities.
-Many areas which are only partially or not implemmented yet are greyed out.
+Many areas which are only partially or not implemented yet are greyed out.
 
 Please visit that [demonstration video](https://bitsquare.io/software-demo) to see the application from both buyers and seller perspective (regtest mode was used in that video).
 
@@ -60,7 +60,7 @@ There is currently only 1 of 2 trade variants implemented: The bitcoin buyer cre
 Both trading parties need to be online until a trade is completed otherwise the trade cannot be completed and also not be removed form the open trades table. 
 
 * **Known usability issues**  
-The screen for paying in bitcoin will be cahnged. We have observed that for some users it is confusing that they have to pay in bitcoin from an external wallet when creating or takeing an offer. The balance field is initially set to 0 BTC and as soon the payment is visible in the network it will display the amount transferred.  
+The screen for paying in bitcoin will be changed. We have observed that for some users it is confusing that they have to pay in bitcoin from an external wallet when creating or taking an offer. The balance field is initially set to 0 BTC and as soon the payment is visible in the network it will display the amount transferred.  
 Clicking on the address opens the default bitcoin application. If that is not your testnet wallet, you need to copy the address by the copy icon on the right.
 
 
