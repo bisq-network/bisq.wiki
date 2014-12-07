@@ -47,14 +47,14 @@ For more information please visit our [Whitepaper](https://bitsquare.io/whitepap
 
 ## Known issues
 
--**Testnet limitations:**  
+* Testnet limitations
 Confirmation time can be painfully long (usually 20 min.) on testnet. There is one situation in the trade process where the bitcoin buyer need to wait for 1 block chain confirmation. All other transactions works with zero confirmation. Testnet has a different behaviour as mainnet and gives a more chaotic and unstable impression due the low difficulty.
 
--**Known restrictions from development state:**  
+* Known restrictions from development state
 There is currently only 1 of 2 trade variants implemented: The bitcoin buyer creates the offer and the seller takes the offer. The case that the seller creates and offer and the buyer takes an offer will be implemented in upcoming milestones.   
 Both trading parties need to be online until a trade is completed otherwise the trade cannot be completed and also not be removed form the open trades table. 
 
--**Known usability issues:**  
+* Known usability issues
 We have observed that for some users it is confusing that they have to pay in bitcoin from an external wallet when creating or takeing an offer. The balance field is initially set to 0 BTC and as soon the payment is visible in the network it will display the amount transferred. Clicking on the address opens the defualt bitcoin application. If that is not your testnet wallet, you need to copy the address by the copy icon on the right.
 
 
