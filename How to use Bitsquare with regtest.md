@@ -34,10 +34,10 @@ Instance for Bob as bitcoin seller:
 You can use a shell script or bat file to make the startup more convenient.
 
 Here is an example for windows:  
-Create a plain text editor (like notepad) and create a bat file (e.g. alice.bat) in your Bitsquare installation folder. This contains the following:  
+Create a plain text editor (like notepad) and create a bat file (e.g. alice.bat) in your Bitsquare installation folder. This contains the following:   
 `start bitsquare.exe --app.name=Bitsquare-Alice --bootstrap.node.ip=127.0.0.1 --bootstrap.node.port=7366 --bootstrap.node.name=localhost --node.port=7367 --bitcoin.network=regtest`
 
-For the second application instance (Bob) use that:  
+For the second application instance (Bob) use that:   
 `start bitsquare.exe --app.name=Bitsquare-Bob --bootstrap.node.ip=127.0.0.1 --bootstrap.node.port=7366 --bootstrap.node.name=localhost --node.port=7368 --bitcoin.network=regtest`
 
 You can now startup the Bitsquare instances of Alice (Bitcoin buyer) and Bob (Bitcoin seller) from those bat files by simply double clicking them.
