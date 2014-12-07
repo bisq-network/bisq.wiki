@@ -5,7 +5,9 @@ In the current alpha version you can already exchange bitcoin against a national
 
 In [regtest mode](https://bitcoin.org/en/developer-examples#regtest-mode) you can run 2 local instances of Bitsquare to simulate a trade between them. In that mode you are not connected with other traders. Please visit our [user guide for regtest mode](https://github.com/bitsquare/bitsquare/wiki/Bitsquare-regtest) for more information about that test setup.
 
-In [testnet mode](https://bitcoin.org/en/developer-examples#testnet) you can trade with other peers who are online. Please use very small bitcoin amounts (0.001 BTC) for the offers to not use up the test coins too fast.  
+In [testnet mode](https://bitcoin.org/en/developer-examples#testnet) you can trade with other peers who are online.  
+Please use very small bitcoin amounts (0.001 BTC) for the offers to not use up the test coins too fast.  
+
 If you want to find enough trading partners online for testing or need help join us at our testing sessions. Sign up for our [mailinglist](https://groups.google.com/forum/#!forum/bitsquare) to receive announcements about our regulary scheduled **Bitsquare WAN parties**.
 
 ## Requirements
