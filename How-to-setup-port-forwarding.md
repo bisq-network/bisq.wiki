@@ -2,7 +2,7 @@ At the moment the Bitsquare application only supports two modes:
 * automatic port forwarding (via UPnP or NAT PMP); or 
 * manual port forwarding. 
 
-We plan to add Relay Mode in the future. If automatic port forwarding fails and you have access to your router settings you can easily setup port forwarding manually. 
+We plan to add Relay Mode in the future. If automatic port forwarding fails and you have access to your router settings you can easily setup port forwarding manually (or enable UPnP if it was disabled). 
 
 ## Enable Port Forwarding Manually
 
