@@ -39,17 +39,18 @@ You need to fund your offers or trades and you can withdraw after a sucessful tr
 As long as an offer is not taken by another trader you can remove the offer any time. Transaction history and trade history give a basic overview about the past activities.
 Many areas which are only partially or not implemmented yet are greyed out.
 
-Please visit that [demonstration video](https://bitsquare.io/software-demo) to see the application from both buyers and seller perspective (used regtest mode).
+Please visit that [demonstration video](https://bitsquare.io/software-demo) to see the application from both buyers and seller perspective (regtest mode was used in that video).
 
 ## Conceptual background
-Bitsquare use dedicated trade wallets for every single trade and not a global application wallet. The reason behind that design is to protect the traders privacy to avoid coin merge.  
-Bitsquare use a security deposit for both the bitcoin buyer and seller, that means that even if you want to buy bitcoin you need to pay in a small amount of bitcoin.  
-When you create an offer you only pay the offer fee at the time when the offer gets published. The security desposit will not leave your local wallet. It is reserved in your Bitsquare trading wallet for the case that a seller will take your offer, so the software can execute the deposit transaction without further interaction from your side.  
+* Bitsquare uses dedicated trade wallets for every single trade and not a global application wallet. The reason behind that design is to protect the traders privacy by avoiding coin merge.  
+* Bitsquare use a security deposit for both the bitcoin buyer and seller, that means that even if you want to buy bitcoin you need to pay in a small amount of bitcoin.  
+* When you create an offer you only pay the offer fee at the time when the offer gets published. The security desposit will not leave your local wallet. It is reserved in your Bitsquare trading wallet for the case that a seller will take your offer, so the software can execute the deposit transaction without further interaction from your side.  
+ 
 For more information please visit our [Whitepaper](https://bitsquare.io/whitepaper.pdf).
 
 ## Known issues
 
-* Testnet limitations
+* ### Testnet limitations
 Confirmation time can be painfully long (usually 20 min.) on testnet. There is one situation in the trade process where the bitcoin buyer need to wait for 1 block chain confirmation. All other transactions works with zero confirmation. Testnet has a different behaviour as mainnet and gives a more chaotic and unstable impression due the low difficulty.
 
 * Known restrictions from development state
