@@ -3,7 +3,7 @@
 To give the community feedback about our development progress and to receive important feedback we release early alpha versions on a regular basis.   
 In the current alpha version you can already exchange bitcoin against a national currency using the bitcoin testnet or regtest mode. The national currency transaction will be simulated in the way that the traders confirm the activities included in a typical national currency transfer (start bank transfer, confirm that money was received on the seller bank account).  
 
-In [regtest mode]https://bitcoin.org/en/developer-examples#regtest-mode) you can run 2 local instances of Bitsquare to simulate a trade between them. In that mode you are not connected with other traders. Please visit our [user guide for regtest mode](https://github.com/bitsquare/bitsquare/wiki/Bitsquare-regtest) for more information about that test setup.
+In [regtest mode](https://bitcoin.org/en/developer-examples#regtest-mode) you can run 2 local instances of Bitsquare to simulate a trade between them. In that mode you are not connected with other traders. Please visit our [user guide for regtest mode](https://github.com/bitsquare/bitsquare/wiki/Bitsquare-regtest) for more information about that test setup.
 
 In testnet mode you can trade with other peers who are online. Please use very small bitcoin amounts (0.001 BTC) for the offers to not use up the test coins too fast.  
 If you want to find enough trading partners online for testing or need help join us at our testing sessions. Sign up for our [mailinglist](https://groups.google.com/forum/#!forum/bitsquare) to receive announcements about our regulary scheduled **Bitsquare WAN parties**.
