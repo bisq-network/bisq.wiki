@@ -2,7 +2,7 @@
 
 ## Introduction
 You can test Bitsquare also locally without any connection to the WAN side P2P network and without another trading partner.  
-For general information please read first our [user guide](https://github.com/bitsquare/bitsquare/wiki/User-Guide). 
+For general information please read first our [user guide](https://github.com/bitsquare/bitsquare/wiki/User-Guide).  
 In that document we will describe the additional steps needed for that test setup.  
 
 The regtest differs from the testnet (and mainnet) network as it runs locally on your computer and is not connected to a P2P network. [Here](https://bitcoin.org/en/developer-examples#regtest-mode) you can find more infromation about the regtest mode.
