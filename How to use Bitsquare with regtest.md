@@ -1,42 +1,39 @@
-# How to use Bitsquare with regtest
+# How to test Bitsquare locally with regtest and 2 instances
 
-## Purpose Of This Guide
+## Introduction
+You can test Bitsquare also locally without any connection to the WAN side P2P network and without another trading partner.  
+For general information please read first our [user guide](https://github.com/bitsquare/bitsquare/wiki/User-Guide). 
+In that document we will describe the additional steps needed for that test setup.  
 
-This guide is directed towards advanced users that want to execute trades in a local network without a second party. This guide is intended for developers only. It explains how to use Bitsquare running from the regtest network. The regtest differs from the mainnet and testnet networks as it is entirely local to your computer. It is used for quickly testing an application before launching it on the testnet or mainnet. [Read more about the regtest network](https://bitcoin.org/en/developer-examples#regtest-mode).
+The regtest differs from the testnet (and mainnet) network as it runs locally on your computer and is not connected to a P2P network. [Here](https://bitcoin.org/en/developer-examples#regtest-mode) you can find more infromation about the regtest mode.
 
-## Download and Install Bitsquare
+## Run Bitcoin Core in regtest mode
+If you run Bitcoin Core in [regtest mode](https://bitcoin.org/en/developer-examples#regtest-mode) **you don't download any blockchain**. So startup is very fast. 
+To start with retest mode you need to edit the [bitcoin.config file](https://en.bitcoin.it/wiki/Running_Bitcoin#Bitcoin.conf_Configuration_File) and set regtest=1 or add -regtest as program argument.  
+You can also create blocks on yourown via the console inside Bitcoin Core. The command for crating a block is: setgenerate true
+For the first time you need to create 101 blocks with "setgenerate true 101".
+Read [here](https://bitcoinj.github.io/testing) for more information.
 
-* Download the latest Bitsquare installer for your operating system from our [releases page](https://github.com/bitsquare/bitsquare/releases).
-* Install as usual.
-* Start Bitcoin Core in regtest mode. This is done by editing the bitcoin.conf file (with Bitcoin Core closed) to include: regtest=1
-
-## Creating 2 Bitsquare instances
-
+## Running 2 Bitsquare instances
 This guide is written for Windows but can be modified to work with Mac and Linux operating systems too.
 
-* You need the most recent version of Java which you can find [here](https://www.java.com/en/download/). Install it.
+* You need the have [Java](https://www.java.com/en/download/) (8u20 or better) installed.
 
-* Then you need to run this java app:  [bitsquare-0.1.0-SNAPSHOT-bootstrapNode.jar](https://github.com/bitsquare/bitsquare/releases/tag/v0.1.0-SNAPSHOT.1)
+* Download the bootstrapNode jar file: [bitsquare-0.1.0-SNAPSHOT-bootstrapNode.jar](https://github.com/bitsquare/bitsquare/releases/download/v0.1.0-SNAPSHOT.1/bitsquare-0.1.0-SNAPSHOT-bootstrapNode.jar). 
 
-* Open the command line interface. Navigate to your Bitsquare installation folder. 
+* To run the bootstrapNode open the console, navigate to the download location and run it with: 
+java -jar bitsquare-0.1.0-SNAPSHOT-bootstrapNode.jar --node.name localhost  
+The bootstrap node is needed for the bootstrap process in the local P2P network.
 
-* Execute the java file:  _java -jar bitsquare-0.1.0-SNAPSHOT-bootstrapNode.jar --node.name localhost_
-
-* Use your favorite text editor to create startalice.bat in your Bitsquare installation folder. This has to contain the following:
+* Use a plain text editor (like notepad) and create a bat file (alice.bat) in your Bitsquare installation folder. This contains the following:
 
 start bitsquare.exe --app.name=Bitsquare-Alice --bootstrap.node.ip=127.0.0.1 --bootstrap.node.port=7366 --bootstrap.node.name=localhost --node.port=7367 --bitcoin.network=regtest
 
-* Now do the same for Bob:
+* Now do the same for the second application instance (Bob):
 
 start bitsquare.exe --app.name=Bitsquare-Bob --bootstrap.node.ip=127.0.0.1 --bootstrap.node.port=7366 --bootstrap.node.name=localhost --node.port=7368 --bitcoin.network=regtest
 
-Save and you’re all set. Doubleclick the .bat files to load two Bitsquare instances and trade with each other. All limitations from the testnet guide apply in regtest as well.
+You can now startup the Bitsquare instances of Alice (Bitcoin buyer) and Bob (Bitcoin seller) from those bat files by simply double clicking them.
 
-## Feedback
+The application behaves the same like in testnet mode, but you can now test from both buyers and sellers perspective on your local machine.
 
-Should you find any errors in the guide, the application or have suggestions for improvement, please raise an [issue](https://github.com/bitsquare/bitsquare/issues/new?labels=%5Bdocs%5D) or send us an [email](mailto:team@bitsquare.io?subject=User+Guide+feedback).
-
-
-
-Version 0.1.0-SNAPSHOT (Alpha)
-Last updated 2014-12-04 07:20:08 UTC
