@@ -51,6 +51,9 @@ Please visit that [demonstration video](https://bitsquare.io/software-demo) to s
 For more information please visit our [Whitepaper](https://bitsquare.io/whitepaper.pdf).
 
 ## Known issues
+* **Problems with OSX security settings**  
+If you cannot run the application (message that the binary is damaged) you need to change the security settings in the OSX system preferences. Under General/Allow App download there are 3 radio buttons. You need to select the last one with "No restrictions" to be able to run the application. 
+We don't support the monopolistic politics of Apple that they force developers to pay a high yearly fee to get a developer certificate and that they are the only certificate authority for proofing that.     
 
 * **Testnet limitations**  
 Confirmation time can be painfully long (usually 20 min.) on testnet. There is one situation in the trade process where the bitcoin buyer need to wait for 1 block chain confirmation. All other transactions works with zero confirmations. Testnet has a different behaviour as mainnet and gives a more chaotic and unstable impression due the low difficulty and testing activities.
