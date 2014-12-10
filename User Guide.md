@@ -29,6 +29,8 @@ You can get free testnet coins at these faucets:
 
 ## Getting Started
 ### P2P network connection
+You need to allow incoming TCP and UDP connections to port 7367 from the bootstrapping nodes IP address 188.226.179.109.
+
 At the moment Bitsquare's P2P network only works if you have either UPnP enabled in your router or if you setup manual port forwarding. In upcoming releases it will work for other network environments as well.
 If you get at the startup an error displayed mentioning that you cannot connect with UPnP, you need to open your routers admin page and check if UPnP is enabled. If it is enabled it seems that UPnP is not working correctly in that environment and you need to setup manual port forwarding. 
 [Here](https://github.com/bitsquare/bitsquare/wiki/How-to-setup-port-forwarding) you can find more information for setting up manual port forwarding.
