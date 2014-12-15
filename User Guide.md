@@ -33,7 +33,7 @@ You need to allow incoming TCP and UDP connections to port 7367 from the bootstr
 
 At the moment Bitsquare's P2P network only works if you have either UPnP enabled in your router or if you setup manual port forwarding. In upcoming releases it will work for other network environments as well.
 If you get an error message displayed at startup mentioning that you cannot connect with UPnP, you need to open your routers admin page and check if UPnP is enabled. If it is enabled it seems that UPnP is not working correctly in that environment and you need to setup manual port forwarding. 
-[Here](https://github.com/bitsquare/bitsquare/wiki/How-to-setup-port-forwarding) you can find more information for setting up manual port forwarding.
+You can find more information for setting up manual port forwarding [here](https://github.com/bitsquare/bitsquare/wiki/How-to-setup-port-forwarding) .
 
 ### Bitcoin network connection
 You need to allow outgoing TCP connections to port 18333 for the [bitcoin testnet](https://en.bitcoin.it/wiki/FAQ#Networking).
