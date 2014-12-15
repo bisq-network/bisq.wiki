@@ -3,7 +3,7 @@
 ## Introduction
 You can test Bitsquare also locally without any connection to the WAN side P2P network and without another trading partner.  
 
-For general information please read first our [user guide](https://github.com/bitsquare/bitsquare/wiki/User-Guide). That document describes the steps needed for the test setup. 
+For general information please read our [user guide](https://github.com/bitsquare/bitsquare/wiki/User-Guide) first. That document describes the steps needed for the test setup. 
 
 This guide is intended for developers and technical users only.
 
