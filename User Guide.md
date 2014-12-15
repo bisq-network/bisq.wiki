@@ -44,12 +44,12 @@ You need to fund your offers or trades and you can withdraw after a successful t
 As long as an offer is not taken by another trader you can remove the offer any time. Transaction history and trade history give a basic overview about past activities.
 Many areas which are only partially or not implemented yet are greyed out.
 
-Please visit this [demonstration video](https://bitsquare.io/software-demo) to see the application from both buyers and seller perspective (regtest mode was used for creating this video).
+Please visit this [demonstration video](https://bitsquare.io/software-demo) to see the application from both buyers and sellers perspectives (regtest mode was used for creating this video).
 
 ## Conceptual background
-* Bitsquare uses **dedicated trade wallets** for every single trade and not a global application wallet. The reason behind that design is to protect the traders privacy by avoiding coin merge.  
+* Bitsquare uses **dedicated trade wallets** for every single trade instead of a global application wallet. The reason behind that design is to protect the traders privacy by avoiding coin merge.  
 
-* Bitsquare use a **security deposit** for both the bitcoin buyer and seller, that means that even if you want to buy bitcoin you need to pay in a small amount of bitcoin.  
+* Bitsquare uses a **security deposit** for both the bitcoin buyer and seller, that means that even if you want to buy bitcoin you need to deposit a small amount of bitcoin.  
 
 * When you create an offer you only pay the offer fee at the time when the offer gets published. The security desposit will not leave your local wallet. It is reserved in your Bitsquare trading wallet for the case that a seller will take your offer, so the software can execute the deposit transaction without further interaction from your side.  
  
