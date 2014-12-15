@@ -41,10 +41,10 @@ You need to allow outgoing TCP connections to port 18333 for the [bitcoin testne
 ## Use cases
 You are able to browse offers, create offers, take other users offers and execute trades.
 You need to fund your offers or trades and you can withdraw after a successful trade. 
-As long as an offer is not taken by another trader you can remove the offer any time. Transaction history and trade history give a basic overview about the past activities.
+As long as an offer is not taken by another trader you can remove the offer any time. Transaction history and trade history give a basic overview about past activities.
 Many areas which are only partially or not implemented yet are greyed out.
 
-Please visit that [demonstration video](https://bitsquare.io/software-demo) to see the application from both buyers and seller perspective (regtest mode was used in that video).
+Please visit this [demonstration video](https://bitsquare.io/software-demo) to see the application from both buyers and seller perspective (regtest mode was used for crating this video).
 
 ## Conceptual background
 * Bitsquare uses **dedicated trade wallets** for every single trade and not a global application wallet. The reason behind that design is to protect the traders privacy by avoiding coin merge.  
