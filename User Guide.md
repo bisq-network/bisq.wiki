@@ -58,18 +58,18 @@ For more information please visit our [Whitepaper](https://bitsquare.io/whitepap
 ## Known issues
 * **Problems with OSX security settings**  
 If you cannot run the application (message that the binary is damaged) you need to change the security settings in the OSX system preferences. Under General/Allow App download there are 3 radio buttons. You need to select the last one with "No restrictions" to be able to run the application. 
-We don't support the monopolistic politics of Apple that they force developers to pay a high yearly fee to get a developer certificate and that they are the only certificate authority for proofing that.     
+We don't support the monopolistic politics of Apple that they force developers to pay a high yearly fee to get a developer certificate and that they are the only certificate authority for proving that.     
 
 * **Testnet limitations**  
-Confirmation time can be painfully long (usually 20 min.) on testnet. There is one situation in the trade process where the bitcoin buyer need to wait for 1 block chain confirmation. All other transactions works with zero confirmations. Testnet has a different behaviour as mainnet and gives a more chaotic and unstable impression due the low difficulty and testing activities.
+Confirmation time can be painfully long (usually 20 min.) on testnet. There is one situation in the trade process where the bitcoin buyer needs to wait for 1 block chain confirmation. All other transactions work with zero confirmations. Testnet has a different behaviour than mainnet and gives a more chaotic and unstable impression due the low difficulty and testing activities.
 
 * **Known restrictions from development state**  
-There is currently only 1 of 2 trade variants implemented: The bitcoin buyer creates the offer and the seller takes the offer. The case that the seller creates and offer and the buyer takes an offer will be implemented in upcoming milestones.   
-Both trading parties need to be online until a trade is completed otherwise the trade cannot be completed and also not be removed form the open trades table. 
+There is currently only 1 of 2 trade variants implemented: The bitcoin buyer creates the offer and the seller takes the offer. The case that a seller creates an offer and a buyer takes an offer will be implemented in upcoming milestones.   
+Both trading parties need to be online until a trade is completed otherwise the trade cannot be completed and also not be removed from the open trades table. 
 
 * **Known usability issues**  
-The screen for paying in bitcoin will be changed. We have observed that for some users it is confusing that they have to pay in bitcoin from an external wallet when creating or taking an offer. The balance field is initially set to 0 BTC and as soon the payment is visible in the network it will display the amount transferred.  
-Clicking on the address opens the default bitcoin application. If that is not your testnet wallet, you need to copy the address by the copy icon on the right.
+The screen for paying in bitcoin will be changed. We have observed that for some users it is confusing that they have to deposit bitcoin from an external wallet when creating or taking an offer. The balance field is initially set to 0 BTC and as soon the payment is visible in the network it will display the amount transferred.  
+Clicking on the address opens the default bitcoin application. If that is not your testnet wallet, you need to copy the address with the copy icon on the right.
 
 
  ## Bug reports
