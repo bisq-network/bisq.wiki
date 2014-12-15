@@ -44,7 +44,7 @@ You need to fund your offers or trades and you can withdraw after a successful t
 As long as an offer is not taken by another trader you can remove the offer any time. Transaction history and trade history give a basic overview about past activities.
 Many areas which are only partially or not implemented yet are greyed out.
 
-Please visit this [demonstration video](https://bitsquare.io/software-demo) to see the application from both buyers and seller perspective (regtest mode was used for crating this video).
+Please visit this [demonstration video](https://bitsquare.io/software-demo) to see the application from both buyers and seller perspective (regtest mode was used for creating this video).
 
 ## Conceptual background
 * Bitsquare uses **dedicated trade wallets** for every single trade and not a global application wallet. The reason behind that design is to protect the traders privacy by avoiding coin merge.  
