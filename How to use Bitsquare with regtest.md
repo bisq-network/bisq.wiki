@@ -13,7 +13,7 @@ The regtest differs from the testnet (and mainnet) network as it runs locally on
 If you run Bitcoin Core in [regtest mode](https://bitcoin.org/en/developer-examples#regtest-mode) **you don't download any blockchain**. So startup is very fast. 
 To start with retest mode you need to edit the [bitcoin.config file](https://en.bitcoin.it/wiki/Running_Bitcoin#Bitcoin.conf_Configuration_File) and set regtest=1 or add -regtest as program argument.  
 
-You can also create blocks on your own via the console inside Bitcoin Core. The command for crating a block is: `setgenerate true`  
+You can also create blocks on your own via the console inside Bitcoin Core. The command for creating a block is: `setgenerate true`  
 
 For the first time you need to create 101 blocks with `setgenerate true 101`.
 
