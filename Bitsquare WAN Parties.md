@@ -20,7 +20,7 @@ We can help you with everything you need, including getting testnet coins for te
 
 The upcoming dates are:
 - Saturday 20th December 2014 @ 5PM (GMT+1 European time)
-- Saturday 3rd January 2015 @ 5PM (GMT+1 European time))
+- Friday 2rd January 2015 @ 5PM (GMT+1 European time))
 
 We look forward to seeing you at the next Bitsquare WAN Party! Please add these dates to your calendar and make sure you join the Bitsquare Developer Mailing List for a reminder email a bit closer to the time! For details about joining the Developer Mailing List please visit:
 https://bitsquare.io/community/
