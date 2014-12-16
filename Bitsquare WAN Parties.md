@@ -1,6 +1,6 @@
 Are you interested in Bitsquare? Have you got a desire to help put Bitsquare to the test in a real world setting? Would you like to experience the latest version of the software and get a chance to talk to the developers directly? Then make sure you put the next Bitsquare WAN Party in your diary!
 
-# What a WAN party is
+# What a Bitsquare WAN party is
 
 The Bitsquare WAN Party is held roughly every two weeks, normally on a Saturday afternoon (CET). They last for roughly an hour and are a chance to put the Bitsquare Application to the test. We encourage as many people as possible to install the software, join the peer-to-peer network and successfully execute trades of the bitcoin testnet. We have members of our team on hand to answer questions, help you get up and running and to document your feedback.
 
