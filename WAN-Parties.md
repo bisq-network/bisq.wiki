@@ -8,7 +8,7 @@ If you want to join a Bitsquare WAN Party there are a few things you need to do:
 - Put the party dates (listed below) in your calendar
 - Setup a bitcoin wallet (when using Bitcoin Core be sure you have synced fully with the network well before the party. This sync process can take a few days so the sooner you do this, the better!) 
 - On the day of party join #bitsquare-trading on the Freenode IRC server
-- Checkout our {user guide](https://github.com/bitsquare/bitsquare/wiki/User-Guide)
+- Checkout our [user guide](https://github.com/bitsquare/bitsquare/wiki/User-Guide)
 - Turn up on time, preferably with a beverage of your choice, and get ready to put Bitsquare to the test!
 
 We can help you with everything you need, including getting testnet coins for testing purposes. These parties are best suited to bitcoin enthusiasts with prior experience using bitcoin. 
