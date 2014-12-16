@@ -1,6 +1,6 @@
 The Bitsquare WAN Party is held roughly every two weeks, normally on a Saturday afternoon (CET). They last for roughly an hour and are a chance to put the Bitsquare Application to the test. We encourage as many people as possible to install the software, join the peer-to-peer network and successfully execute trades of the bitcoin testnet. We have members of our team on hand to answer questions, help you get up and running and to document your feedback.
 
-Bitsquare is still in the early stages of development and as it is using a cutting edge P2P network we need your help to see how that network behaves under real world conditions. Testing a P2P networks comes with intristic complexity due the multitude of network environments and possible failure situations.  
+Bitsquare is still in the early stages of development and as it is using a cutting edge P2P network we need your help to **see how that network behaves under real world conditions**. Testing a P2P networks comes with intristic complexity due the multitude of network environments and possible failure situations.  
 
 We are working iteratively to get the network stable for a worldwide trading network, but we are still in the early days. We tested successfully in small groups but we still don't know how reliably it will perform when 100's or 1000's of nodes are connected. Please keep in mind that you are involved in a testing process where things can succeed, or they can fail. Whatever the outcome it is really useful for supporting us in developing Bitsquare.  
 
