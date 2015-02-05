@@ -18,7 +18,7 @@ To enable port forwarding manually please follow these steps:
 --node.port=7366 --node.useManualPortForwarding=true
 
 If you use gradle to run from the source code start with that:
-./gradlew run -Pargs="--node.port=7366 --node.useManualPortForwarding=true"
+./gradlew run -Pargs="--node.useManualPortForwarding=true"
 
 (Please note: Every router is different. Please consult the manual for your router if these instructions don't match your router interface)
 
