@@ -1,4 +1,3 @@
-# Test setup
 Here is a quick summary of the steps you need to do to make testing Bitsquare more comfortable.
 
 ## Run Bitcoin Core in regtest mode
