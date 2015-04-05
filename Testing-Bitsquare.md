@@ -1,6 +1,6 @@
 Here is a quick summary of the steps you need to do to make testing Bitsquare more comfortable.
 
-## Run Bitcoin Core in regtest mode
+### Run Bitcoin Core in regtest mode
 You can run Bitcoin Core in [regtest mode](https://bitcoin.org/en/developer-examples#regtest-mode) so **you don't download the huge mainnet blockchain**. Bitcoin Core starts up fast in that mode and the disc space needed is very limited.  
 
 To start with retest mode you need to edit the [bitcoin.config file](https://en.bitcoin.it/wiki/Running_Bitcoin#Bitcoin.conf_Configuration_File) and set `regtest=1` or add `-regtest` as program argument.  
