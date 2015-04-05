@@ -1,5 +1,5 @@
 Here is a quick summary of the steps you need to do to make testing Bitsquare more comfortable.
-
+## Basic setup
 ### Run Bitcoin Core in regtest mode
 You can run Bitcoin Core in [regtest mode](https://bitcoin.org/en/developer-examples#regtest-mode) so **you don't download the huge mainnet blockchain**. Bitcoin Core starts up fast in that mode and the disc space needed is very limited.  
 
@@ -25,8 +25,8 @@ Here is the complete bitcoin.config:
 Generate a new block:
 `setgenerate true 1`
 
-
-## Running multiple local Bitsquare clients
+## Advanced topics
+#### Running multiple local Bitsquare clients
 If you want to test the trade process with 2 local Bitsquare clients to see both sides, you need to set the ```--app.name``` program argument and append that when starting Bitsquare from the console:
 
 `Bitsquare --app.name=Bitsquare_Alice`  
@@ -34,14 +34,14 @@ If you want to test the trade process with 2 local Bitsquare clients to see both
 
 There is a known issue when both clients are connected with port forwarding that the DHT operations are not working correctly. As that problem appears only for that special test setup it will probably not get fixed soon. If you run into that just disable UPnP so you get connected with relay mode. 
 
-## Using testnet or mainnet
+#### Using testnet or mainnet
 If you want to use the testnet or mainnet you need to add the``--bitcoin.network` program argument:
 
 `Bitsquare --bitcoin.network=testnet`  
 Using mainnet with real money is of course not recommended at all at that point of development. The software is **not ready for usage with real money** yet! 
 Also note that the different networks are separated in the DHT, so offers published in testnet are not visible on the regtest network.
 
-## Enable UPnP in your router if possible
+#### Enable UPnP in your router if possible
 If you get connected with relay mode you might check if you can enable UPnP in your routers admin page.
 If not, no worry, relay mode is fully functional, it just does not fully facilitate the potential of P2P networks if many nodes are connected with relay mode (where any other well connected node is your relay node).  
 Alternatively you can setup also manual portforwarding as described [here](https://github.com/bitsquare/bitsquare/wiki/How-to-setup-port-forwarding).
