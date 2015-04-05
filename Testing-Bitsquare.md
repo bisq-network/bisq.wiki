@@ -37,7 +37,7 @@ There is a known issue when both clients are connected with port forwarding that
 ## Using testnet or mainnet
 If you want to use the testnet or mainnet you need to add the``--bitcoin.network` program argument:
 
-`Bitsquare --bitcoin.network=testnet`
+`Bitsquare --bitcoin.network=testnet`  
 Using mainnet with real money is of course not recommended at all at that point of development. The software is **not ready for usage with real money** yet! 
 Also note that the different networks are separated in the DHT, so offers published in testnet are not visible on the regtest network.
 
