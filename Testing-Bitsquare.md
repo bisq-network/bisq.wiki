@@ -19,8 +19,8 @@ Note, that if you have used regtest before it might be that your local blockchai
 
 ### Summary:
 Here is the complete bitcoin.config:  
-`regtest=1  
-connect=188.226.179.109:18444`
+`regtest=1`  
+`connect=188.226.179.109:18444`
 
 Generate a new block:
 `setgenerate true 1`
