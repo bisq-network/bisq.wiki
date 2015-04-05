@@ -9,6 +9,7 @@ To start with retest mode you need to edit the [bitcoin.config file](https://en.
 Additionally you should add `connect=188.226.179.109:18444` to connect to a regtest node running on a Bitcoin server. That setup makes it possible to transfer Bitcoin between different local regtest clients as **we create our own private testnet**.  
 
 Using the official Bitcoin testnet is of course also possible, but has the disadvantage that it takes up to 20 min. to get a block confirmed, which makes testing very time consuming. 
+Using a localhose only regtest mode is also possible but that prevents you from trading with peers on other machines.
 
 ### Create a new block:
 Open the console inside Bitcoin Core (Help -> Debug Window -> Console) and enter `setgenerate true` to create a new block.
@@ -30,6 +31,8 @@ If you want to test the trade process with 2 local Bitsquare clients to see both
 
 `Bitsquare --app.name=Bitsquare_Alice`
 `Bitsquare --app.name=Bitsquare_Bob`
+
+There is a known issue when both clients are connected with port forwarding that the DHT operations are not working correctly. As that problem appears only for that special test setup it will probably not get fixed soon. If you run into that just disable UPnP so you get connected with relay mode. 
 
 ## Using testnet or mainnet
 If you want to use the testnet or mainnet you need to add the``--bitcoin.network` program argument:
