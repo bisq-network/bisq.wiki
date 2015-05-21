@@ -23,16 +23,16 @@ Read [here](https://bitcoinj.github.io/testing) for more information.
 
 * You need the have [Java](https://www.java.com/en/download/) (8u20 or better) installed.
 
-* Download the bootstrapNode jar file: [bitsquare-0.1.0-SNAPSHOT-bootstrapNode.jar](https://github.com/bitsquare/bitsquare/releases/download/v0.1.0-SNAPSHOT.1/bitsquare-0.1.0-SNAPSHOT-bootstrapNode.jar). 
+* Download the latest bootstrapNode jar file: [bootstrapNode.jar](https://github.com/bitsquare/bitsquare/releases). 
 
-* Run the bootstrapNode with: 
-`java -jar bitsquare-0.1.0-SNAPSHOT-bootstrapNode.jar --node.name localhost`  
-The bootstrap node is needed for the bootstrap process in the local P2P network. It must be running befor you start the Bitsquare application (as well as Bitcoin Core).
+* Run the bootstrapNode: 
+`java -jar bootstrapNode.jar`  
+The bootstrap node is needed for the bootstrap process in the local P2P network. It must be running before you start the Bitsquare application (as well as Bitcoin Core).
 
 * You need to pass a list of program arguments to the 2 different instances.  
 Instance for Alice as bitcoin buyer:   
-`--app.name=Bitsquare-Alice --bootstrap.node.ip=127.0.0.1 --bootstrap.node.port=7366 --bootstrap.node.name=localhost --node.port=7367 --bitcoin.network=regtest`  
+`--bitcoin.network=regtest --bootstrap.node.ip=127.0.0.1 --bootstrap.node.name=localhost --app.name=Bitsquare-Regtest-Alice`  
 Instance for Bob as bitcoin seller:  
-`--app.name=Bitsquare-Bob --bootstrap.node.ip=127.0.0.1 --bootstrap.node.port=7366 --bootstrap.node.name=localhost --node.port=7368 --bitcoin.network=regtest` 
+`--bitcoin.network=regtest --bootstrap.node.ip=127.0.0.1 --bootstrap.node.name=localhost --app.name=Bitsquare-Regtest-Bob` 
 
 The application behaves the same like in testnet mode, but you can now test from both buyers and sellers perspective on your local machine.
