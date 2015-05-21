@@ -1,8 +1,10 @@
-At the moment the Bitsquare application only supports two modes:
-* automatic port forwarding (via UPnP or NAT PMP); or 
-* manual port forwarding. 
+The Bitsquare application supports different netwrok connection modes:
+* automatic port forwarding (via UPnP or NAT PMP)
+* manual port forwarding
+* relay mode
+* direct mode
 
-We plan to add Relay Mode in the future. If automatic port forwarding fails and you have access to your router settings you can easily setup port forwarding manually (or enable UPnP if it was disabled). 
+If automatic port forwarding fails you get connected with relay mode. That has some performance drawbacks. If you have access to your router settings you can easily setup port forwarding manually (or enable UPnP if it was disabled). 
 
 ## Enable Port Forwarding Manually
 
@@ -16,9 +18,6 @@ To enable port forwarding manually please follow these steps:
 6. Add the following program arguments when you startup the Bitsquare application:
 
 --node.port=7366 --node.useManualPortForwarding=true
-
-If you use gradle to run from the source code start with that:
-./gradlew run -Pargs="--node.useManualPortForwarding=true"
 
 (Please note: Every router is different. Please consult the manual for your router if these instructions don't match your router interface)
 
