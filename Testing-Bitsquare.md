@@ -5,7 +5,7 @@ You can run Bitcoin Core in [regtest mode](https://bitcoin.org/en/developer-exam
 
 To start with retest mode you need to edit the [bitcoin.config file](https://en.bitcoin.it/wiki/Running_Bitcoin#Bitcoin.conf_Configuration_File) and set `regtest=1` or add `-regtest` as program argument.  
 
-### Join own private regnet network:
+### Join own private regnet network (UPDATE: node not running at the moment):
 Additionally you should add `connect=188.226.179.109:18444` to connect to a regtest node running on a Bitcoin server. That setup makes it possible to transfer Bitcoin between different local regtest clients as **we create our own private testnet**.  
 
 Using the official Bitcoin testnet is of course also possible, but has the disadvantage that it takes up to 20 min. to get a block confirmed, which makes testing very time consuming. 
