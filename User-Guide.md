@@ -29,11 +29,7 @@ You can get free testnet coins at these faucets:
 
 ## Getting Started
 ### P2P network connection
-You need to allow incoming TCP and UDP connections to port 7367 from the bootstrapping nodes IP address 188.226.179.109.
-
-At the moment Bitsquare's P2P network only works if you have either UPnP enabled in your router or if you setup manual port forwarding. In upcoming releases it will work for other network environments as well.
-If you get an error message displayed at startup mentioning that you cannot connect with UPnP, you need to open your routers admin page and check if UPnP is enabled. If it is enabled it seems that UPnP is not working correctly in that environment and you need to setup manual port forwarding. 
-You can find more information for setting up manual port forwarding [here](https://github.com/bitsquare/bitsquare/wiki/How-to-setup-port-forwarding) .
+You need to allow incoming TCP and UDP connections to port 7371 (7371 testnet, 7370 mainnet, 7372 regtest) from the bootstrapping nodes IP addresses 188.226.179.109, 52.24.144.42 and 52.11.125.194.
 
 ### Bitcoin network connection
 You need to allow outgoing TCP connections to port 18333 for the [bitcoin testnet](https://en.bitcoin.it/wiki/FAQ#Networking).
@@ -56,16 +52,8 @@ Please visit this [demonstration video](https://bitsquare.io/software-demo) to s
 For more information please visit our [Whitepaper](https://bitsquare.io/whitepaper.pdf).
 
 ## Known issues
-* **Problems with OSX security settings**  
-If you cannot run the application (message that the binary is damaged) you need to change the security settings in the OSX system preferences. Under General/Allow App download there are 3 radio buttons. You need to select the last one with "No restrictions" to be able to run the application. 
-We don't support the monopolistic politics of Apple that they force developers to pay a high yearly fee to get a developer certificate and that they are the only certificate authority for proving that.     
-
 * **Testnet limitations**  
 Confirmation time can be painfully long (usually 20 min.) on testnet. There is one situation in the trade process where the bitcoin buyer needs to wait for 1 block chain confirmation. All other transactions work with zero confirmations. Testnet has a different behaviour than mainnet and gives a more chaotic and unstable impression due the low difficulty and testing activities.
-
-* **Known restrictions from development state**  
-There is currently only 1 of 2 trade variants implemented: The bitcoin buyer creates the offer and the seller takes the offer. The case that a seller creates an offer and a buyer takes an offer will be implemented in upcoming milestones.   
-Both trading parties need to be online until a trade is completed otherwise the trade cannot be completed and also not be removed from the open trades table. 
 
 * **Known usability issues**  
 The screen for paying in bitcoin will be changed. We have observed that for some users it is confusing that they have to deposit bitcoin from an external wallet when creating or taking an offer. The balance field is initially set to 0 BTC and as soon the payment is visible in the network it will display the amount transferred.  
