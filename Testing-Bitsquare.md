@@ -32,7 +32,7 @@ If you want to test the trade process with 2 local Bitsquare clients to see both
 `Bitsquare --app.name=Bitsquare_Alice`  
 `Bitsquare --app.name=Bitsquare_Bob`
 
-There is a known issue when both clients are connected with port forwarding that the DHT operations are not working correctly. As that problem appears only for that special test setup it will probably not get fixed soon. If you run into that just disable UPnP so you get connected with relay mode. 
+There is a known issue when both clients are connected with port forwarding that the DHT operations are not working correctly. As that problem appears only for that special test setup it will probably not get fixed soon. If you run into that just disable UPnP in your router or in the Bitsquare app (settings/network) so you get connected with relay mode. 
 
 #### Using testnet or mainnet
 If you want to use the testnet or mainnet you need to add the``--bitcoin.network` program argument:
