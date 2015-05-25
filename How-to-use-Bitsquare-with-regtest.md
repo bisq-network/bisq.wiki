@@ -31,8 +31,8 @@ The bootstrap node is needed for the bootstrap process in the local P2P network.
 
 * You need to pass a list of program arguments to the 2 different instances.  
 Instance for Alice as bitcoin buyer:   
-`--bitcoin.network=regtest --bootstrap.node.ip=127.0.0.1 --bootstrap.node.name=localhost --app.name=Bitsquare-Regtest-Alice`  
+`--bitcoin.network=regtest --bootstrap.node.ip=127.0.0.1 --bootstrap.node.port=7372 --bootstrap.node.p2pId=12 --bootstrap.node.name=localhost --app.name=Bitsquare-Regtest-Alice`  
 Instance for Bob as bitcoin seller:  
-`--bitcoin.network=regtest --bootstrap.node.ip=127.0.0.1 --bootstrap.node.name=localhost --app.name=Bitsquare-Regtest-Bob` 
+`--bitcoin.network=regtest --bootstrap.node.ip=127.0.0.1 --bootstrap.node.port=7372 --bootstrap.node.p2pId=12 --bootstrap.node.name=localhost --app.name=Bitsquare-Regtest-Bob` 
 
 The application behaves the same like in testnet mode, but you can now test from both buyers and sellers perspective on your local machine.
