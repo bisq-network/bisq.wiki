@@ -1,4 +1,4 @@
-## How to test Bitsquare
+## Guilde for testing Bitsquare
 ### Introduction
 In the testing phase the Bitcoin side is limited to testnet (or regtest).
 
