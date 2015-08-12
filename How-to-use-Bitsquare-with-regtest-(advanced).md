@@ -23,7 +23,7 @@ Read [here](https://bitcoinj.github.io/testing) for more information.
 
 * You need the have [Java](https://www.java.com/en/download/) (8u20 or better) installed.
 
-* Download the latest bootstrapNode jar file: [bootstrapNode.jar](https://github.com/bitsquare/bitsquare/releases). 
+* Download the latest BootstrapNodeMain jar file: [BootstrapNodeMain.jar](https://github.com/bitsquare/bitsquare/releases). 
 
 * Run the BootstrapNodeMain: 
 `java -jar BootstrapNodeMain.jar`  
