@@ -3,10 +3,9 @@
 Bitsquare Wiki
 ------------------
 
-Welcome to the Bitsquare Wiki. Bitsquare is a cross-platform desktop application that allows users to trade fiat money (dollars, euros, etc) for bitcoin without relying on centralized exchanges such as Coinbase, Bitstamp or (the former) Mt. Gox. 
+Welcome to the Bitsquare Wiki. Bitsquare is a cross-platform desktop application that allows users to trade national currencies or AltCoins for bitcoin avoiding all the problems which come with centralized exchanges. 
 
-This wiki has been created and maintained by the Bitsquare Community. On the Wiki you will find a selection of User Guides and tutorials to make using Bitsquare as easy and simple as possible. 
-
+This wiki provides additional to the webpage more practical and technical information. 
 Please browse using the Pages menu on the right hand side of this page.
 
 Further Reading
