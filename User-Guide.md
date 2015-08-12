@@ -61,4 +61,9 @@ Clicking on the address opens the default bitcoin application. If that is not yo
 
 
  ## Bug reports
-The application is under heavy development and many areas are not much tested yet. If you encounter problems or bugs please add an issue to our [Github issue tracker](https://github.com/bitsquare/bitsquare/issues/new).
+The application is under heavy development and many areas are not much tested yet. If you encounter problems or bugs please add an issue to our [Github issue tracker](https://github.com/bitsquare/bitsquare/issues/new). Alternatively you can send a mail to manfred [at] bitsquare [dot] io.
+If you can attach the log file it make analyzing the issue much easier for us. You can find the log file in the application directory which is located at those locations:                                   
+Mac OSX: /Users/<username>/Library/Application Support/Bitsquare/bitsquare.log
+Linux: /home/<username>/.Bitsquare/bitsquare.log
+Windows XP: C:\Documents and Settings\<username>\Application Data\Bitsquare\bitsquare.log
+Windows Vista, 7: %appdata%/Bitsquare/bitsquare.log  
