@@ -27,7 +27,7 @@ Here are two examples of what the settings could look like in your router menu:
 
 ### Example #1
 
-![](http://www.screenshot.at/images/portforwarding_example.png)
+![](https://www.bitsquare.io/images/portforwarding_example.png)
 
 ### Example #2
 
