@@ -17,7 +17,7 @@ To enable port forwarding manually please follow these steps:
 5. Select the correct interface 
 6. Add the following program arguments when you startup the Bitsquare application:
 
---node.port=7371 --node.useManualPortForwarding=true
+--node.port=7371 --node.useManualPortForwarding=true  (7371 is for testnet)
 
 (Please note: Every router is different. Please consult the manual for your router if these instructions don't match your router interface)
 
