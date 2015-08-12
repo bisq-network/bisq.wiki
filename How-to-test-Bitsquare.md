@@ -1,4 +1,4 @@
-## Testing Bitsquare
+## How to test Bitsquare
 ### Introduction
 In the testing phase the Bitcoin side is limited to testnet (or regtest).
 
