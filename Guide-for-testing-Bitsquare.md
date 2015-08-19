@@ -56,10 +56,10 @@ For more information please visit the [Bitsquare whitepaper](https://bitsquare.i
 ## Report Bugs
 If you encounter problems or bugs, please add the issue to our [Github issue tracker](https://github.com/bitsquare/bitsquare/issues/new). Alternatively, you can send an email to manfred [at] bitsquare [dot] io. Kindly attach the log file, which makes analysis of the issue much easier for us. You can find the log file in these locations: 
                  
-Mac OSX: /Users/username/Library/Application Support/Bitsquare/bitsquare.log  
-Linux: /home/username/.Bitsquare/bitsquare.log  
-Windows XP: C:\Documents and Settings\username\Application Data\Bitsquare\bitsquare.log  
-Windows Vista, 7: %appdata%/Bitsquare/bitsquare.log   
+**Mac OSX**: /Users/username/Library/Application Support/Bitsquare/bitsquare.log  
+**Linux**: /home/username/.Bitsquare/bitsquare.log  
+**Windows XP**: C:\Documents and Settings\username\Application Data\Bitsquare\bitsquare.log  
+**Windows Vista or 7**: %appdata%/Bitsquare/bitsquare.log   
 
 ## Want to Test?
 Sign up for our [mailing list](https://groups.google.com/forum/#!forum/bitsquare) to receive a reminder email when the test draws near.
