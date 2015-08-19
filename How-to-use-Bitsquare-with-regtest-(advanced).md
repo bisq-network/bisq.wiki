@@ -16,7 +16,7 @@ On your first use, you need to create 101 blocks using `setgenerate true 101`. Y
 
 Read [here](https://bitcoinj.github.io/testing) for more information.
 
-## Running Two Bitsquare instances
+## Running Two Bitsquare Instances
 The following need to be downloaded/installed to set up two Bitsquare instances:
 
 * [Java](https://www.java.com/en/download/) (8u20 or better)
