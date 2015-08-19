@@ -1,4 +1,3 @@
-## Guide for testing Bitsquare
 ### Introduction
 The test of Bitsquare's peer-to-peer currency trading network will involve the simulation of national currencies (fiat) being exchanged for [testnet](https://bitcoin.org/en/developer-examples#testnet) (or regtest) bitcoins. These trade simulations require that:
 
