@@ -9,7 +9,7 @@ The test of Bitsquare's peer-to-peer currency trading network will involve the s
 
 4. Bitcoin buyers confirm when they've received one blockchain confirmation, which on the testnet can take up to 20 minutes
 
-(Note: In [regtest mode](https://bitcoin.org/en/developer-examples#regtest-mode) you can run two local instances of Bitsquare to simulate a trade between them. In that mode you are not connected with other traders. Please visit our [user guide for regtest mode](https://github.com/bitsquare/bitsquare/wiki/How-to-use-Bitsquare-with-regtest) for more information about this advanced test setup.)
+(Note: In [regtest mode](https://bitcoin.org/en/developer-examples#regtest-mode) you can run two local instances of Bitsquare to simulate a trade between them. In that mode you are not connected with other traders. Please visit our [user guide for regtest mode](https://github.com/bitsquare/bitsquare/wiki/How-to-use-Bitsquare-with-regtest-%28advanced%29) for more information about this advanced test setup.)
 
 ## Requirements
 ### 1. Download Bitsquare
