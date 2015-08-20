@@ -25,19 +25,19 @@ The following need to be downloaded/installed to set up two Bitsquare instances:
 
 The bootstrap node is needed for the bootstrap process in the local P2P network. It must be running before you start the Bitsquare application and Bitcoin Core. Run the BootstrapNodeMain with this command: `java -jar BootstrapNodeMain.jar`.
 
-Before starting the trade instances you also need to setup an arbitrator. Pass a list of program arguments to the application instance for the arbitrator. 
-`--bitcoin.network=regtest --bootstrap.node.ip=127.0.0.1 --bootstrap.node.port=7372 --bootstrap.node.p2pId=12 --bootstrap.node.name=localhost --app.name=Bitsquare-Regtest-Arbitrator` 
-
-Once you have started up that instance, click the menu button Account and select the Arbitraor registration tab.
-There you need to enter a private invitation key for registering as arbitrator.
-Use that testing key: 6ac43ea1df2a290c1c8391736aa42e4339c5cb4f110ff0257a13b63211977b7a
+Before starting the trade instances you also need to setup an arbitrator. Pass a list of program arguments to the application instance for the arbitrator.  
+`--bitcoin.network=regtest --bootstrap.node.ip=127.0.0.1 --bootstrap.node.port=7372 --bootstrap.node.p2pId=12 --bootstrap.node.name=localhost --app.name=Bitsquare-Regtest-Arbitrator`  
+  
+Once you have started up that instance, click the menu button Account and select the Arbitraor registration tab.  
+There you need to enter a private invitation key for registering as arbitrator.   
+Use that testing key: 6ac43ea1df2a290c1c8391736aa42e4339c5cb4f110ff0257a13b63211977b7a  
 Setup the language you support and complete the rgistration. After that you can close that instance and go on with the traders instances, which will auto-select that registered arbitrator if there is a matching language defined.
 
-After that you can startup the 2 traders instances.
-This instance features Alice as the bitcoin buyer:   
+After that you can startup the 2 traders instances.  
+This instance features Alice as the bitcoin buyer:    
 `--bitcoin.network=regtest --bootstrap.node.ip=127.0.0.1 --bootstrap.node.port=7372 --bootstrap.node.p2pId=12 --bootstrap.node.name=localhost --app.name=Bitsquare-Regtest-Alice`  
 
-Instance for Bob as the bitcoin seller:  
+Instance for Bob as the bitcoin seller:   
 `--bitcoin.network=regtest --bootstrap.node.ip=127.0.0.1 --bootstrap.node.port=7372 --bootstrap.node.p2pId=12 --bootstrap.node.name=localhost --app.name=Bitsquare-Regtest-Bob` 
 
 The application will behave the same as in testnet mode, but you can now test from both the buyer's and seller's perspective on your local machine.
