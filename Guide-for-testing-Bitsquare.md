@@ -46,9 +46,9 @@ You need to allow outgoing TCP connections to port 18333 for the [bitcoin testne
 ## Background
 Bitsquare uses **dedicated trade wallets** for each individual trade, instead of a global application wallet.
 
-Bitsquare requires a **security deposit** of 0.1 BTC for both the bitcoin buyer and seller, which gets locked for the duration of the trade and does not leave the individual trader's wallet.
+Bitsquare requires a **security deposit** of 0.1 BTC for both the bitcoin buyer and seller, which gets locked for the duration of the trade and will be fully returned after the trade has completed.
 
-When you create an offer, you only pay the **offer fee** when the offer is published. If a seller takes your offer, the Bitsquare protocol executes your deposit without the need for further interaction on your side.
+When you create an offer, you only pay the **offer fee** when the offer is published. If a seller takes your offer, the Bitsquare protocol creates a deposit transaction without manual interaction.
 
 For more information please visit the [Bitsquare whitepaper](https://bitsquare.io/whitepaper.pdf).
 
