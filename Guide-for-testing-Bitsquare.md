@@ -3,7 +3,7 @@ The test of Bitsquare's peer-to-peer currency trading network will involve the s
 
 1. Testnet bitcoins be traded in small amounts (0.001 BTC) in order to conserve testnet coins
 
-2. To setup a dummy Fiat account for OKPay in the Accounts section. You can also use other payment methods including Altcoins, but to find trading peers you need to have the same payment method.
+2. To setup a dummy Fiat account for OKPay in the application's <Accounts> section. You can also use other payment methods including Altcoins, but to find trading peers you need to have the same payment method and currency selected. That is why we recommend to use OKPay, as they offer multiple currencies and makes it easier to find trading peers.
 
 3. Bitcoin buyers confirm in the user interface (UI) that they've “sent” simulated fiat transfers (bank transfer, money wire, etc.)
 
