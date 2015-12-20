@@ -16,6 +16,12 @@ The test of Bitsquare's peer-to-peer currency trading network will involve the s
 ## Requirements
 ### 1. Download Bitsquare
 Get [the latest version](https://github.com/bitsquare/bitsquare/releases) of Bitsquare, which supports all major operating systems.
+If you have used an older version of Bitsquare you should remove the old application data directory to avoid conflicts due non compatible changes. If you have funds in your testnet wallet be sure to withdraw first your funds before installing the new version.
+Location of the data directory:
+**Mac OSX**: /Users/username/Library/Application Support/Bitsquare
+**Linux**: /home/username/.Bitsquare
+**Windows XP**: C:\Documents and Settings\username\Application Data\Bitsquare
+**Windows Vista or 7**: %appdata%/Bitsquare
 
 ### 2. Get a Bitcoin wallet
 You'll need a Bitcoin wallet which supports the testnet, like Bitcoin Core. Note that if you run Bitcoin Core in [testnet mode](https://bitcoin.org/en/developer-examples#testnet), the blockchain download may take a few hours. 
