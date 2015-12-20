@@ -1,4 +1,7 @@
-The security model of Bitsquare requires that both traders pay a **security deposit** when they start a trade.  
+The security model of Bitsquare requires that both traders pay a **security deposit** when they start a trade.
+The security deposit will be fully refunded once the trade is completed. 
+Only in case of a dispute the security deposit will be used as payment for the effort of the arbitrator to resolve the dispute. Only the losing party will lose his security deposit, the winning party gets fully refunded his security deposit after the dispute is resolved.
+ 
 The trader who is creating the offer (offerer) needs to fund his local trade wallet with the required amount of funds (security deposit + trading fee + mining fee, if he is the bitcoin buyer also the trade amount).  
 That funds are not leaving his local wallet (except the trading fee which is paid at offer creation) but is reserved for the time when another trader will take the offer and the software is going to execute the trade.  
 As your client software does not require user interactivity the needed funds to start the trade and do the payment to the 2 of 3 MultiSig deposit address needs to be available.  
