@@ -3,11 +3,13 @@ The test of Bitsquare's peer-to-peer currency trading network will involve the s
 
 1. Testnet bitcoins be traded in small amounts (0.001 BTC) in order to conserve testnet coins
 
-2. Bitcoin buyers confirm in the user interface (UI) that they've “sent” simulated fiat transfers (bank transfer, money wire, etc.)
+2. To setup a dummy Fiat account for OKPay in the Accounts section. You can also use other payment methods including Altcoins, but to find trading peers you need to have the same payment method.
 
-3. Bitcoin sellers confirm in the UI that they've “received” the simulated fiat transfers 
+3. Bitcoin buyers confirm in the user interface (UI) that they've “sent” simulated fiat transfers (bank transfer, money wire, etc.)
 
-4. Bitcoin buyers confirm when they've received one blockchain confirmation, which on the testnet can take up to 20 minutes
+4. Bitcoin sellers confirm in the UI that they've “received” the simulated fiat transfers 
+
+5. Bitcoin buyers confirm when they've received one blockchain confirmation, which on the testnet can take up to 20 minutes
 
 (Note: In [regtest mode](https://bitcoin.org/en/developer-examples#regtest-mode) you can run two local instances of Bitsquare to simulate a trade between them. In that mode you are not connected with other traders. Please visit our [user guide for regtest mode](https://github.com/bitsquare/bitsquare/wiki/How-to-use-Bitsquare-with-regtest-%28advanced%29) for more information about this advanced test setup.)
 
@@ -34,19 +36,14 @@ If you are unable to get testnet coins from a faucet, ping us on [our IRC channe
 ### Software Demo
 Watch [this video](https://bitsquare.io/blog/bitsquare-v0-4-payment-methods-and-arbitrtion-system/) to view the Bitsquare application in action from both the buyer's and the seller's perspective. The video also covers important use cases and features.
 
-### Bitsquare Network Requirements
-You need to allow incoming TCP and UDP connections to port 7371 (7371 testnet, 7370 mainnet, 7372 regtest). Allow these connections from the three bootstrapping nodes' IP addresses:
-* 188.226.179.109
-* 52.24.144.42
-* 52.11.125.194
-
-### Bitcoin Network Requirements
-You need to allow outgoing TCP connections to port 18333 for the [bitcoin testnet](https://en.bitcoin.it/wiki/FAQ#Networking).
+### Bitsquare Network
+Bitsquare use Tor to connect to other Bitsquare nodes and a local Tor Hidden Service to be reachable for other Bitsquare nodes. 
+For the Bitcoin network you need to allow outgoing TCP connections to port 18333 for the [bitcoin testnet](https://en.bitcoin.it/wiki/FAQ#Networking).
 
 ## Background
-Bitsquare uses **dedicated trade wallets** for each individual trade, instead of a global application wallet.
+Bitsquare uses [dedicated trade wallets](https://github.com/bitsquare/bitsquare/wiki/Dedicated-trade-wallets) for each individual trade, instead of a global application wallet.
 
-Bitsquare requires a **security deposit** of 0.1 BTC for both the bitcoin buyer and seller, which gets locked for the duration of the trade and will be fully returned after the trade has completed.
+Bitsquare requires a [security deposit](https://github.com/bitsquare/bitsquare/wiki/Security-deposit) of 0.1 BTC for both the bitcoin buyer and seller, which gets locked for the duration of the trade and will be fully returned after the trade has completed.
 
 When you create an offer, you only pay the **offer fee** when the offer is published. If a seller takes your offer, the Bitsquare protocol creates a deposit transaction without manual interaction.
 
@@ -60,5 +57,5 @@ If you encounter problems or bugs, please add the issue to our [Github issue tra
 **Windows XP**: C:\Documents and Settings\username\Application Data\Bitsquare\bitsquare.log  
 **Windows Vista or 7**: %appdata%/Bitsquare/bitsquare.log   
 
-## Want to Test?
-Sign up for our [mailing list](https://groups.google.com/forum/#!forum/bitsquare) to receive a reminder email when the test draws near.
+## Want to help testing?
+Sign up for our [mailing list](https://groups.google.com/forum/#!forum/bitsquare) to receive a reminder email when public testing sessions draws near.
