@@ -1,0 +1,1 @@
+[Here](https://bitsquare.io/arbitration_system.pdf) you can find all the details about the arbitration system and the dispute process.
