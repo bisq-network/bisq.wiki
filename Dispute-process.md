@@ -1,1 +1,1 @@
-[Here](https://bitsquare.io/arbitration_process.pdf) is a pdf with all the details about the arbitration system and the dispute process.
+[Here](https://bitsquare.io/arbitration_process.pdf) you can find all the details about the arbitration system and the dispute process.
