@@ -1,7 +1,7 @@
 ### Important information
 The application is still in **alpha version** and testing with Bitcoin Mainnet comes with the risk to lose funds in case of software bugs.  
 It is **not recommended** to switch to Mainnet yet but for those who are impatient and are willing to take the risk, we enabled to switch Mainnet in the "Settings" -> "Network info" screen.
-To limit the possible losses the maximum allowed trading amount and the security deposit are reduced to 0.01 BTC on Mainnet.
+To limit the possible losses the maximum allowed trading amount and the security deposit are reduced to 0.01 BTC on Mainnet. 
 
 In times when the blockchain gets stressed by too many transactions, it might take longer to get the transaction into the blockchain if the mining fee is not set high enough.
 Inside Bitsquare all transactions are using a mining fee of 0.0002 BTC. When you send funds from your external wallet to the Bitsquare trading wallet you need to take care that you use a sufficiently high fee. We recommend 0.0002 BTC (or 50-100 satoshi/byte).
@@ -12,7 +12,7 @@ Watch [this video](https://bitsquare.io/blog/bitsquare-v0-4-payment-methods-and-
 
 ### Bitsquare Network
 Bitsquare use Tor to connect to other Bitsquare nodes and a local Tor Hidden Service to be reachable for other Bitsquare nodes. 
-For the Bitcoin network you need to allow outgoing TCP connections to port 8333 for the [bitcoin testnet](https://en.bitcoin.it/wiki/FAQ#Networking).
+For the Bitcoin network you need to allow outgoing TCP connections to port 8333 for the [bitcoin mainnet](https://en.bitcoin.it/wiki/FAQ#Networking).
 
 ## Background
 Bitsquare uses [dedicated trade wallets](https://github.com/bitsquare/bitsquare/wiki/Dedicated-trade-wallets) for each individual trade, instead of a global application wallet.
