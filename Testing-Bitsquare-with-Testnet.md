@@ -1,5 +1,10 @@
+### Notice
+Testnet would be the perfect way to test Bitsquare while it is still in alpha.  
+Unfortunately using Testnet can be very cumbersome as the Testnet is often used for experiments and stress tests causing highly unpredictable confirmation times. We have observed confirmation times of a few seconds up to hours.  
+Also the required mining fee to get into a block was sometimes abnormal high (e.g. 0.02 BTC).
+
 ### Introduction
-The test of Bitsquare's peer-to-peer currency trading network will involve the simulation of national currencies (fiat) being exchanged for [testnet](https://bitcoin.org/en/developer-examples#testnet) (or regtest) bitcoins. These trade simulations require that:
+The test of Bitsquare will involve the simulation of national currencies (fiat) being exchanged for [testnet](https://bitcoin.org/en/developer-examples#testnet) (or regtest) bitcoins. These trade simulations require that:
 
 1. Testnet bitcoins be traded in small amounts (0.001 BTC) in order to conserve testnet coins
 
