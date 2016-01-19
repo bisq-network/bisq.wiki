@@ -1,6 +1,6 @@
 ### Important information
 The application is still in **alpha version** and testing with Bitcoin Mainnet comes with the risk to lose funds in case of software bugs.  
-It is **not recommended** to switch to Mainnet yet but for those who are impatient and are willing to take the risk, we enabled to switch Mainnet in the "Settings" / "Network info" screen.
+It is **not recommended** to switch to Mainnet yet but for those who are impatient and are willing to take the risk, we enabled to switch Mainnet in the "Settings" -> "Network info" screen.
 To limit the possible losses the maximum allowed trading amount and the security deposit are reduced to 0.01 BTC on Mainnet.
 
 In times when the blockchain gets stressed by too many transactions, it might take longer to get the transaction into the blockchain if the mining fee is not set high enough.
