@@ -4,7 +4,9 @@ It is **not recommended** to switch to Mainnet yet but for those who are impatie
 To limit the possible losses the maximum allowed trading amount and the security deposit are reduced to 0.01 BTC on Mainnet. 
 
 In times when the blockchain gets stressed by too many transactions, it might take longer to get the transaction into the blockchain if the mining fee is not set high enough.
-Inside Bitsquare all transactions are using a mining fee of 0.0003 BTC. When you send funds from your external wallet to the Bitsquare trading wallet you need to take care that you use a sufficiently high fee. We recommend 0.0003 BTC (or 50-100 satoshi/byte).
+Inside Bitsquare all transactions are using a mining fee of 0.0003 BTC. 
+**When you send funds from your external wallet to the Bitsquare trading wallet you need to take care that you use a sufficiently high fee.** 
+We recommend 0.0003 BTC (or 50-100 satoshi/byte).
 
 ## Getting Started
 ### Software Demo
