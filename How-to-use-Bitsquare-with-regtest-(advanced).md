@@ -27,14 +27,14 @@ The SeedNode is needed for the bootstrap process in the P2P network. It must be 
 Program arguments: myAddress (incl. port) bitcoinNetworkId maxConnections useLocalhost seedNodes (separated with |). BitcoinNetworkId: The id for the bitcoin network (Mainnet = 0, TestNet = 1, Regtest = 2)
 
 Before starting the trade instances you also need to set up an arbitrator. Pass this list of program arguments to the application instance to create the arbitrator:  
-`--bitcoin.network=regtest --useLocalhost=true --node.port=2222 --devTest=true --app.name=Bitsquare-Local-Regtest-Arbitrator`
+`--bitcoin.network=regtest --useLocalhost=true --node.port=2222 --app.name=Bitsquare-Local-Regtest-Arbitrator`
 
 Once the arbitrator instance is created, click the menu button "Account" and select the "Arbitraor Registration" tab. Here the user enters his private invitation key. Use the testing key: 6ac43ea1df2a290c1c8391736aa42e4339c5cb4f110ff0257a13b63211977b7a. Select your preferred language to complete the arbitrator registration. Then you can close the instance and proceed to create the trader instances (see below), which will auto-select your registered arbitrator (provided a matching language is defined).
 
 This instance features Alice as the bitcoin buyer:    
-`--bitcoin.network=regtest --node.port=3332 --useLocalhost=true --devTest=true --app.name=Bitsquare-Local-Regtest-Alice`  
+`--bitcoin.network=regtest --node.port=3332 --useLocalhost=true --app.name=Bitsquare-Local-Regtest-Alice`  
 
 Instance for Bob as the bitcoin seller:   
-`--bitcoin.network=regtest --node.port=4442 --useLocalhost=true --devTest=true --app.name=Bitsquare-Local-Regtest-Bob` 
+`--bitcoin.network=regtest --node.port=4442 --useLocalhost=true --app.name=Bitsquare-Local-Regtest-Bob` 
 
 With that setup you can do trades in regtest mode in localhost environment (not over Tor and therefor the startup is faster) and test from both the buyer's and seller's perspective on your local machine.
