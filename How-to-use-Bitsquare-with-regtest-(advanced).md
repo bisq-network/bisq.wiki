@@ -37,4 +37,4 @@ This instance features Alice as the bitcoin buyer:
 Instance for Bob as the bitcoin seller:   
 `--bitcoin.network=regtest --node.port=4442 --useLocalhost=true --app.name=Bitsquare-Local-Regtest-Bob` 
 
-With that setup you can do trades in regtest mode in localhost environment (not over Tor and therefor the startup is faster) and test from both the buyer's and seller's perspective on your local machine.
+With that setup you can do trades in regtest mode in localhost environment (not over Tor and therefor the startup is faster) and test from both the buyer's and seller's perspective on your local machine. Please remember to generate a new block in the Bitcoin Core console after taking an offer.
