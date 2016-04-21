@@ -16,3 +16,6 @@ Other altcoins need to fulfill the following requirements:
 
 Bitsquare has no funds for professional PR. We rely on people to help to spread the word about Bitsquare. If an altcoin community is active to support and promote Bitsquare it will raise it's chance to get added.
 
+Please send requests for adding a coin to the email address at the contact page at bitsquare.io.
+Provide the ticker symbol, the coin name, a link to the webpage, an example address and blockchain explorer.
+Once the coin is added to Bitsquare please send me a link where you have promoted Bitsquare as exchange for your coin (at least on the webpage under official exchanges is has to be listed).
