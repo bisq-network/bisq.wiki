@@ -1,7 +1,7 @@
 The classic Bitsquare installation doesn't accept the arbitration key for regtesting. You have to modify some lines of the Bitsquare source code to make the key work.
 
 # Download the needed sources and prepare Bitsquare
-You have to download the BitcoinJ fork and Bitsquare like [here](https://github.com/bitsquare/bitsquare/blob/master/doc/build.md). Just follow the steps 1 to 7.
+You have to download the BitcoinJ fork and Bitsquare as shown [here](https://github.com/bitsquare/bitsquare/blob/master/doc/build.md). Just follow the steps 1 to 7.
 
 # Edit the source code
 To enable the dev key for the Arbitration you have to edit the file bitsquare/core/src/main/java/io/bitsquare/arbitration/ArbitratorManager.java. Use the text editor you like.  Navigate to the line 87 and put a comma at the end of the line. Press return to go to the next line and paste the following line:
