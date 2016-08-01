@@ -7,6 +7,8 @@ Before testing Bitsquare in regtest mode, read the [user guide](https://github.c
 
 The regtest differs from the testnet and mainnet networks because it runs a local Bitcoin network on your computer. You can find more information about the bitcoin regtest mode [here](https://bitcoin.org/en/developer-examples#regtest-mode).
 
+**You also need to change some lines in the source code of Bitsquare. Therefore you need to compile the code from source. Just read [this](https://github.com/bitsquare/bitsquare/wiki/How-to-prepare-your-Bitsquare-source-code-for-regtest-mode) article for more info.**
+
 ## Run Bitcoin Core in Regtest Mode
 If you run Bitcoin Core in [regtest mode](https://bitcoin.org/en/developer-examples#regtest-mode) **you don't download any blockchain**. This makes the startup process quick.
 
