@@ -72,4 +72,4 @@ I have tried to use vnc on my Android Nexus phone and can interact with Bitsquar
 
 IMPORTANT  I have found that ssh from the gce console can become nonworking quite easily. I suggest that you find another safer way to access your vps-computer using e. g. login. I have had to redo this installation about six times now due to this serious problem. Even if ssh fails, VNC will tend to work.
 
-UPDATE Aug. 21: A problem I found and could not solve is that cut and paste does now work using RealVNC. I now switched the client to Jump Desktop without any changes to the server that I connect to. This works much better and seems to be faster also. I bought Jump Desktop for about $35 from Apple Store. Worth every penny given the trouble I've had with RealVNC.
+UPDATE Aug. 21: A problem I found and could not solve is that cut and paste does now work using RealVNC. I now switched the client to Jump Desktop without any changes to the server that I connect to. This works better and seems to be faster also. Still I have some cut and paste issues. I bought Jump Desktop for about $35 from Apple Store. 
