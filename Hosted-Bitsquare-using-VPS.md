@@ -71,3 +71,5 @@ On the vnc-desktop under application/other you should find Bitsquare and be able
 I have tried to use vnc on my Android Nexus phone and can interact with Bitsquare also then. It is thus seems possible to trade using a mobile phone.
 
 IMPORTANT  I have found that ssh from the gce console can become nonworking quite easily. I suggest that you find another safer way to access your vps-computer using e. g. login. I have had to redo this installation about six times now due to this serious problem. Even if ssh fails, VNC will tend to work.
+
+UPDATE Aug. 21: A problem I found and could not solve is that cut and paste does now work using RealVNC. I now switched the client to Jump Desktop without any changes to the server that I connect to. This works much better and seems to be faster also. I bought Jump Desktop for about $35 from Apple Store. Worth every penny given the trouble I've had with RealVNC.
