@@ -5,7 +5,49 @@ It's possible to install and view Bitsquare using a Google Compute Engine instan
 Go to Google compute engine (https://cloud.google.com/compute/) and start an instance using the free trial. One gets $300 credit and 60 days trial period. I used one CPU, 40 GByte of boot disk, and the default value of RAM, 3.75 GB.
 I chose Ubuntu 16.04 LTS as the operating system.
 
-How to make a project and start an instance is explained in: https://goo.gl/1Ljy7O which also explains how to install a vnc-server. In short, ssh to your instance, which can be done from the google compute engine (gce) console, then execute:
+How to make a project and start an instance is explained in: https://goo.gl/1Ljy7O which also explains how to install a vnc-server. In short, ssh to your instance, which can be done from the google compute engine (gce) console, then execute the following script:
+
+```
+sudo apt-get -y update;
+sudo apt-get -y install tightvncserver;
+sudo apt-get -y install aptitude tasksel
+sudo tasksel install gnome-desktop --new-install;
+sudo apt-get -y install gnome-panel gnome-settings-daemon metacity nautilus gnome-terminal;
+sudo apt-get -y install ubuntu-desktop;
+sudo apt-get -y install gnome-session-fallback;
+mkdir .vnc;
+
+echo "#!/bin/sh
+[ -x /etc/vnc/xstartup ] && exec /etc/vnc/xstartup
+[ -r $HOME/.Xresources ] && xrdb $HOME/.Xresources
+xsetroot -solid grey -cursor_name left_ptr 
+vncconfig -iconic &
+x-terminal-emulator -geometry 80x24+10+10 -ls -title "$VNCDESKTOP Desktop" &
+x-window-manager &
+gnome-session &        
+gnome-panel &
+gnome-settings-daemon &
+metacity &
+nautilus &" > .vnc/xstartup;
+chmod 755 .vnc/xstartup;
+
+wget https://github.com/bitsquare/bitsquare/releases/download/v0.4.9.8/Bitsquare-64bit-0.4.9.8.deb;
+sudo dpkg -i Bitsquare-64bit-0.4.9.8.deb;
+
+```
+Then start vncserver with the command_
+```
+$ vncserver
+```
+
+which will prompt you for two passwords, one for interactive vnc and one for watch only vnc. The start vncserver again using e. g. the command:
+```
+$ $ vncserver -geometry 1280x1024
+```
+
+
+
+
 
 ```
 $ sudo apt-get update
