@@ -46,7 +46,7 @@ $ vncserver
 ```
 which will prompt you for two passwords, one for interactive vnc and one for watch only vnc. The start vncserver again using the command:
 ```
-$ $ vncserver -geometry 1280x1024
+$ vncserver -geometry 1280x1024
 ```
 One then has to open the Firewall on the instance which is best explained in: https://goo.gl/1Ljy7O
 This is done on the gce console in the web browser. 
