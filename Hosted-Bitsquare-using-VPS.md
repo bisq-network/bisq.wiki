@@ -57,5 +57,5 @@ You can now login to your VPS desktop using the vncviewer on your local computer
 I have tried to use vnc on my Android Nexus phone and can interact with Bitsquare also then (using Jump Desktop). It is thus seems possible to trade using a mobile phone.
 
 
-IMPORTANT  I have found that ssh from the gce console can become nonworking quite easily. I suggest that you find another safer way to access your vps-computer using e. g. login. I have had to redo this installation about six times now due to this serious problem. Even if ssh fails, VNC will tend to work.
+IMPORTANT  I have found that ssh from the gce console can become nonworking quite easily. I suggest that you find another safer way to access your vps-computer using, e. g., ssh from a terminal. I have had to redo this installation about six times now due to this serious problem. 
 
