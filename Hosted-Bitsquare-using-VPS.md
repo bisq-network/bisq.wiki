@@ -44,15 +44,15 @@ Then start vncserver with the command:
 ```
 $ vncserver
 ```
-which will prompt you for two passwords, one for interactive vnc and one for watch only vnc. The start vncserver again using the command:
+which will prompt you for two passwords, one for interactive vnc and one for view-only vnc. The start vncserver again using the command:
 ```
 $ vncserver -geometry 1280x1024
 ```
-One then has to open the Firewall on the instance which is best explained in: https://goo.gl/1Ljy7O
+One then has to open the firewall on the instance which is best explained in: https://goo.gl/1Ljy7O
 This is done on the gce console in the web browser. 
-You can now login to your VPS desktop using the vncviewer on your local computer, using the IP-adress of your instance followed by the right port (5901), e. g. 130.45.67.12:5901. There should be a nicely looking desktop in your vncviewer, either interactive or view only depending on which password you used. I use Jump Desk as a vncviewer, which I bought for about $35 from Apple Store. Bitsquare is found under under the menu Applications/Other and may be opened by double-clicking.
+You can now login to your VPS desktop using the vncviewer on your local computer, using the IP-adress of your instance followed by the right port (5901), exemplified by 123.45.67.89:5901. There should be a nicely looking desktop in your vncviewer, either interactive or view-only depending on which password you used. I use Jump Desk as a vncviewer, which I bought for about $35 from Apple Store. Bitsquare is found under under the menu Applications/Other and may be opened by clicking it.
 
-I have tried to use vnc on my Android Nexus phone and can interact with Bitsquare also then. It is thus seems possible to trade using a mobile phone.
+I have tried to use vnc on my Android Nexus phone and can interact with Bitsquare also then (using Jump Desktop). It is thus seems possible to trade using a mobile phone.
 
 Older instructions without an installation script are given below:
 
