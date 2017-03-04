@@ -13,6 +13,6 @@ The arbitrator will get paid by the buyer's security deposit which is then lost 
 
 A similar situation would be at the end of the trade when the seller needs to confirm that he has received the Fiat payment. If he would not follow the trade protocol and does not confirm the receipt, he would also run the risk that his security deposit will get lost and will be used as payment for the arbitrator who will decide in favor of the buyer.
 
-The amount for the security deposit is 0.3 BTC and is independent of the trade amount, as in case of a dispute it is needed as payment for the arbitrator and his required work to resolve a dispute is independent of the trade amount as well.
+The amount for the security deposit is 0.03 BTC and is independent of the trade amount, as in case of a dispute it is needed as payment for the arbitrator and his required work to resolve a dispute is independent of the trade amount as well.
 
 For more information regarding the security model and the overall concept please check out the [whitepaper](https://bitsquare.io/bitsquare.pdf).
