@@ -33,7 +33,7 @@ metacity &
 nautilus &" > .vnc/xstartup;
 chmod 755 .vnc/xstartup;
 
-wget https://github.com/bitsquare/bitsquare/releases/download/v0.4.9.9.3/Bitsquare-64bit-0.4.9.9.3,deb;
+wget https://github.com/bitsquare/bitsquare/releases/download/v0.4.9.9.3/Bitsquare-64bit-0.4.9.9.3.deb;
 sudo dpkg -i Bitsquare-64bit-0.4.9.9.3.deb;
 
 ```
