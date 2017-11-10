@@ -1,13 +1,13 @@
 <img src="https://bitsquare.io/images/logo.png" width="240"/>
 
-Bitsquare Wiki
+Bisq Wiki
 ------------------
 
-Bitsquare is a cross-platform desktop application that allows users to trade national currencies or alternative crypto currencies for bitcoin avoiding all the problems which come with centralized exchanges. 
+Bisq is a cross-platform desktop application that allows users to trade national currencies or alternative crypto currencies for bitcoin avoiding all the problems which come with centralized exchanges. 
 
 This wiki provides additional to the webpage more practical and technical information. 
 
 Further Reading
 ------------------
 
-For more information about Bitsquare please visit the [Bitsquare Website](https://bitsquare.io).
+For more information about Bisq please visit the [Bisq Website](https://bisq.network).
