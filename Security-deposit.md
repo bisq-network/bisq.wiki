@@ -1,4 +1,4 @@
-The security model of Bitsquare requires that both traders pay a **security deposit** when they start a trade.
+The security model of Bisq requires that both traders pay a **security deposit** when they start a trade.
 The security deposit will be fully refunded once the trade is completed. 
 Only in case of a dispute the security deposit will be used as payment for the effort of the arbitrator to resolve the dispute. Only the losing party will lose his security deposit, the winning party gets fully refunded his security deposit after the dispute is resolved.
  
@@ -15,4 +15,4 @@ A similar situation would be at the end of the trade when the seller needs to co
 
 The amount for the security deposit is 0.03 BTC and is independent of the trade amount, as in case of a dispute it is needed as payment for the arbitrator and his required work to resolve a dispute is independent of the trade amount as well.
 
-For more information regarding the security model and the overall concept please check out the [whitepaper](https://bitsquare.io/bitsquare.pdf).
+For more information regarding the security model and the overall concept please check out the [whitepaper](https://bisq.network/docs/exchange/whitepaper).
