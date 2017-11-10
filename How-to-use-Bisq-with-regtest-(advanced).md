@@ -39,3 +39,6 @@ Instance for Bob as the bitcoin seller:
 `--baseCurrencyNetwork=BTC_REGTEST --bitcoinRegtestHost localhost --btcNodes localhost:18444 --nodePort 2003 --seedNodes=localhost:2222 --useLocalhost true --appName Bitsquare-Regtest-Bob` 
 
 With that setup you can do trades in regtest mode in localhost environment (not over Tor and therefor the startup is faster) and test from both the buyer's and seller's perspective on your local machine. Please remember to generate a new block in the Bitcoin Core console after taking an offer.
+
+## Open a dispute
+If you want to test arbitration locally you need to navigate to the Portfolio/Open Trades tab and press `Ctrl+o` or `Cmd+o` to manually open a dispute.
