@@ -1,13 +1,13 @@
-# How to test Bitsquare locally with regtest and two instances
+# How to test Bisq locally with regtest and two instances
 
 ## Introduction
-You can test Bitsquare locally without any connection to the Tor bases P2P network, and without another trading partner. Note that this method is intended for developers and technical users only.
+You can test Bisq locally without any connection to the Tor bases P2P network, and without another trading partner. Note that this method is intended for developers and technical users only.
 
-Before testing Bitsquare in regtest mode, read the [user guide](https://github.com/bitsquare/bitsquare/wiki/Guide-for-testing-Bitsquare) to learn about the basic setup process.
+Before testing Bisq in regtest mode, read the [user guide](https://github.com/bisq-network/exchange/wiki/How-to-prepare-your-Bisq-source-code-for-regtest-mode) to learn about the basic setup process.
 
 The regtest differs from the testnet and mainnet networks because it runs a local Bitcoin network on your computer. You can find more information about the bitcoin regtest mode [here](https://bitcoin.org/en/developer-examples#regtest-mode).
 
-**You also need to change some lines in the source code of Bitsquare. Therefore you need to compile the code from source. Just read [this](https://github.com/bitsquare/bitsquare/wiki/How-to-prepare-your-Bitsquare-source-code-for-regtest-mode) article for more info.**
+**You also need to change some lines in the source code of Bisq. Therefore you need to compile the code from source. Just read [this](https://github.com/bisq-network/exchange/wiki/How-to-prepare-your-Bisq-source-code-for-regtest-mode) article for more info.**
 
 ## Run Bitcoin Core in Regtest Mode
 If you run Bitcoin Core in [regtest mode](https://bitcoin.org/en/developer-examples#regtest-mode) **you don't download any blockchain**. This makes the startup process quick.
@@ -18,14 +18,14 @@ On your first use, you need to create 101 blocks using `generate 101` via the co
 
 Read [here](https://bitcoinj.github.io/testing) for more information.
 
-## Running Two Bitsquare Instances
-The following need to be downloaded/installed to set up two Bitsquare instances:
+## Running Two Bisq Instances
+The following need to be downloaded/installed to set up two Bisq instances:
 
 * [Java](https://www.java.com/en/download/) (8u20 or better)
 
-* The latest SeedNode jar file: [SeedNode.jar](https://github.com/bitsquare/bitsquare/releases)
+* The latest SeedNode jar file: [SeedNode.jar](https://github.com/bisq-network/exchange/releases)
 
-The SeedNode is needed for the bootstrap process in the P2P network. It must be running before you start the Bitsquare application. Run the SeedNode.jar with the command: `java -jar SeedNode.jar --baseCurrencyNetwork=BTC_REGTEST --nodePort 2222 --useLocalhost true`.
+The SeedNode is needed for the bootstrap process in the P2P network. It must be running before you start the Bisq application. Run the SeedNode.jar with the command: `java -jar SeedNode.jar --baseCurrencyNetwork=BTC_REGTEST --nodePort 2222 --useLocalhost true`.
 
 Before starting the trade instances you also need to set up an arbitrator. Activate the acceptance of developer keys by setting `USE_DEV_PRIVILEGE_KEYS = true` in [DevEnv.java](https://github.com/bisq-network/exchange/blob/master/common/src/main/java/io/bisq/common/app/DevEnv.java). Pass the following list of program arguments to the application instance to create the arbitrator:  
 `--baseCurrencyNetwork=BTC_REGTEST --bitcoinRegtestHost localhost --btcNodes localhost:18444 --nodePort 2001 --seedNodes=localhost:2222 --useLocalhost true --appName Bitsquare-Regtest-Arbitrator`
