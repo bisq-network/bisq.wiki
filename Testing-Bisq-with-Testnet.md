@@ -61,7 +61,7 @@ When you create an offer, you only pay the **offer fee** when the offer is publi
 For more information please visit the [Bisq whitepaper](https://bisq.network/docs/exchange/whitepaper).
 
 ## Report Bugs
-If you encounter problems or bugs, please add the issue to our [Github issue tracker](https://github.com/bitsquare/bitsquare/issues/new). Alternatively, you can send an email to manfred [at] bitsquare [dot] io. Kindly attach the log file, which makes analysis of the issue much easier for us. You can find the log file in these locations: 
+If you encounter problems or bugs, please add the issue to our [Github issue tracker](https://github.com/bisq-network/exchange/issues/new). Alternatively, you can send an email to manfred [at] bitsquare [dot] io. Kindly attach the log file, which makes analysis of the issue much easier for us. You can find the log file in these locations: 
                  
 **Mac OSX**: /Users/user/Library/Application Support/Bisq/bitsquare.log  
 **Linux**: /home/user/.local/share/Bisq/bitsquare.log  
