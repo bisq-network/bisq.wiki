@@ -25,20 +25,22 @@ The following need to be downloaded/installed to set up two Bisq instances:
 
 * The latest SeedNode jar file: [SeedNode.jar](https://github.com/bisq-network/exchange/releases)
 
-The SeedNode is needed for the bootstrap process in the P2P network. It must be running before you start the Bisq application. Run the SeedNode.jar with the command: `java -jar SeedNode.jar --baseCurrencyNetwork=BTC_REGTEST --nodePort 2002 --useLocalhost true`.
+The SeedNode is needed for the bootstrap process in the P2P network. It must be running before you start the Bisq application. Run the SeedNode.jar with the command: `java -jar SeedNode.jar --baseCurrencyNetwork=BTC_REGTEST --useLocalhostForP2P=true --nodePort=2002 --myAddress=localhost:2002 --appName=bisq-BTC_REGTEST_Seed_2002`.
 
 Before starting the trade instances you also need to set up an arbitrator. Activate the acceptance of developer keys by setting `USE_DEV_PRIVILEGE_KEYS = true` in [DevEnv.java](https://github.com/bisq-network/exchange/blob/master/common/src/main/java/io/bisq/common/app/DevEnv.java). Pass the following list of program arguments to the application instance to create the arbitrator:  
-`--baseCurrencyNetwork=BTC_REGTEST --bitcoinRegtestHost localhost --btcNodes localhost:18444 --nodePort 4777 --seedNodes=localhost:2002 --useLocalhost true --appName Bitsquare-Regtest-Arbitrator`
+`--baseCurrencyNetwork=BTC_REGTEST --useLocalhostForP2P=true --nodePort=9222 --appName=bisq-BTC_REGTEST_Arb`
 
-Once the arbitrator instance is created, click the menu button "Account", press Ctrl+R or Cmd+R to reveal the hidden "Arbitrator Registration" tab and select it. Here the user enters his private invitation key. Use the testing key (which is usually commented out in code): ``6ac43ea1df2a290c1c8391736aa42e4339c5cb4f110ff0257a13b63211977b7a``. Select your preferred language to complete the arbitrator registration. Then you can close the instance and proceed to create the trader instances (see below), which will auto-select your registered arbitrator (provided a matching language is defined).
+Once the arbitrator instance is created, click the menu button "Account", press alt+R to reveal the hidden "Arbitrator Registration" tab and select it. Here you get prefilled the developer registration key. Select your preferred language to complete the arbitrator registration. Then you can close the instance and proceed to create the trader instances (see below), which will auto-select your registered arbitrator (provided a matching language is defined).
 
 This instance features Alice as the bitcoin buyer:    
-`--baseCurrencyNetwork=BTC_REGTEST --bitcoinRegtestHost localhost --btcNodes localhost:18444 --nodePort 4555 --seedNodes=localhost:2002 --useLocalhost true --appName Bitsquare-Regtest-Alice`  
+`--baseCurrencyNetwork=BTC_REGTEST --useLocalhostForP2P=true --nodePort=3632 --appName=bisq-BTC_REGTEST_Ali`  
 
 Instance for Bob as the bitcoin seller:   
-`--baseCurrencyNetwork=BTC_REGTEST --bitcoinRegtestHost localhost --btcNodes localhost:18444 --nodePort 4666 --seedNodes=localhost:2002 --useLocalhost true --appName Bitsquare-Regtest-Bob` 
+`--baseCurrencyNetwork=BTC_REGTEST --useLocalhostForP2P=true --nodePort=3333 --appName=bisq-BTC_REGTEST_Bob` 
 
 With that setup you can do trades in regtest mode in localhost environment (not over Tor and therefor the startup is faster) and test from both the buyer's and seller's perspective on your local machine. Please remember to generate a new block in the Bitcoin Core console after taking an offer.
+
+Of course you can run those instances from the development IDE (we recommend IntelliJ) and set the program arguments there.
 
 ## Open a dispute
 If you want to test arbitration locally you need to navigate to the Portfolio/Open Trades tab and press `Ctrl+o` or `Cmd+o` to manually open a dispute.
