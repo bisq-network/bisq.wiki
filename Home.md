@@ -1,4 +1,5 @@
-<img src="https://bitsquare.io/images/logo.png" width="240"/>
+<img src="https://user-images.githubusercontent.com/119942/34069130-e5f48f62-e1fe-11e7-8a00-753e25a897f4.png" width="240"/>
+
 
 Bisq Wiki
 ------------------
