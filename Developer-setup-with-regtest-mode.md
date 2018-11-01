@@ -2,20 +2,16 @@
 ## Introduction
 You can test Bisq locally without requiring a connection to the Tor-based P2P network and without requiring another trading partner by using regtest mode.
 
-**Note that this method is intended for developers and technical users only for the purpose of testing Bisq. You will need to edit lines in the source code of Bisq, requiring you to compile the code from source.**
-
 The regtest environment differs from the testnet and mainnet networks because it runs a local Bitcoin network on your computer and allows you to run multiple instances of Bisq to simulate each side of a trade. This environment is ideally suited for testing because you are able to create blocks on demand (no need to wait for confirmations) and you don't need to download the entire blockchain, therefore startup and trading is much faster.
 
 You can find more information about the Bitcoin regtest mode [here](https://bitcoin.org/en/developer-examples#regtest-mode).
 
-Before testing Bisq in regtest mode, read the [Bisq wiki](https://github.com/bisq-network/bisq/wiki/4.1.-How-to-prepare-your-Bisq-source-code-for-regtest-mode) to learn about the basic setup process.
-
 ## Run Bitcoin Core in Regtest Mode
 Running Bitcoin Core in regtest mode does not require you to download the blockchain making the startup process quick.
 
-To begin, navigate to the [bitcoin.config file](https://en.bitcoin.it/wiki/Running_Bitcoin#Bitcoin.conf_Configuration_File) and set regtest=1, or add -regtest as a program argument when starting the Bitcoin Core binary.
+To begin, navigate to the [bitcoin.config file](https://en.bitcoin.it/wiki/Running_Bitcoin#Bitcoin.conf_Configuration_File) and set regtest=1, or add -regtest as a program argument when starting the Bitcoin Core or bitcoind binary.
 
-On your first use, you need to create 101 blocks using `generate 101` via the console inside Bitcoin Core.
+On your first use, you need to create 101 blocks using `generate 101` via the console inside Bitcoin Core ot the terminal with bitcoind.
 
 _Note that while testing the trade process, when you need a blockchain confirmation the command for creating a single block is: `generate 1`._
 
@@ -24,7 +20,7 @@ Read the [bitcoinj wiki](https://bitcoinj.github.io/testing#regression-test-mode
 ## Run the Seed Node
 The seed node is required for the bootstrap process in the P2P network. It must be running before you start the Bisq application.
 
-Run SeedNode.jar (after building from source, will be located in the seednode/build/libs folder) with the command: `java -jar SeedNode.jar --baseCurrencyNetwork=BTC_REGTEST --useLocalhostForP2P=true --nodePort=2002 --myAddress=localhost:2002 --appName=bisq-BTC_REGTEST_Seed_2002 --useDevPrivilegeKeys=true`.
+Run the seednode.jar (after building from source, will be located in the seednode/build/libs folder) with the command: `java -jar SeedNode.jar --baseCurrencyNetwork=BTC_REGTEST --useLocalhostForP2P=true --nodePort=2002 --myAddress=localhost:2002 --appName=bisq-BTC_REGTEST_Seed_2002 --useDevPrivilegeKeys=true`.
 
 ## Setup the Arbitrator Instance
 Before starting instances of the Bisq application as "traders", you will need to start and configure an instance of Bisq as an "arbitrator".
