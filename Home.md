@@ -6,7 +6,7 @@ Bisq
 
 Bisq is a cross-platform desktop application that allows users to trade national currencies or alternative crypto currencies for bitcoin avoiding all the problems which come with centralized exchanges. 
 
-For more information about Bisq please visit the [Bisq Website](https://bisq.network).
+For more information, see https://bisq.network/intro and for step-by-step getting started instructions, see https://bisq.network/get-started.
 
 For developers
 ------------------
