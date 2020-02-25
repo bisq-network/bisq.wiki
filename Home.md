@@ -1,1 +1,1 @@
-This wiki will soon be removed. See [README](https://github.com/bisq-network/bisq#readme).
+See https://bisq.wiki
